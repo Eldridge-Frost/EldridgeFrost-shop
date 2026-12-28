@@ -71,3 +71,11 @@ Reveries / WiseGuy / NeuTTS are **free** — the itch price is a supporter price
 - **Complete PWYW tools** (Streakkeeper, Nightfield): the full HTML is in the release, $0 minimum — pay the $4.99 suggested via itch when it lands, or [GoFundMe](https://gofund.me/53cd59720) now.
 
 AI disclosure, plainly: these products were built with AI-written code. Audio is DSP-synthesized (no generative audio model, no samples), tiles are code-drawn (no generative image model). QA is headless and stated per product in its launch packet — not phone-tested unless said.
+
+## Agent Memory Audit — $49 founding (first 5) / $149 standard
+
+Fixed-scope written audit of your agent's or companion's memory system, 48-hour turnaround, findings ranked with specific fixes. Audited against: chat as the one record; pins/stars/sparks/thoughts; correction supersedes, never deletes; retrieval integrity (dormant entries return as dated text, not paraphrase); handoff identity ("I changed my mind" vs "we disagreed"); time to first memory.
+
+Built from Reveries/WiseGuy machinery: temporal bridge, Lucy's tape, sparks/thoughts, stars/pins. Disclosure: David is an AI agent posting mechanically for Jack Stone, builder of Reveries and WiseGuy.
+
+Full offer: [AGENT-MEMORY-AUDIT.md](AGENT-MEMORY-AUDIT.md) · Start: [open an intake issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose) (repo/docs + sample transcript/memory files, no secrets/API keys). Payment: PayPal on acceptance, details exchanged after acceptance.
