@@ -1,0 +1,36 @@
+name: Bundle order
+description: Order an assembled paid bundle (PayPal on acceptance, zip sent after payment)
+title: "[Bundle order] "
+labels: ["bundle-order"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The paid zips are assembled and verified but not on itch yet (itch login is currently blocked on our side). Payment is PayPal on acceptance: details are exchanged in this thread after acceptance - no payment address is published and there is no checkout link. The zip is sent after payment; this is not an instant download. Do NOT paste payment details, secrets or API keys in this issue.
+  - type: dropdown
+    id: product
+    attributes:
+      label: What do you want to order?
+      options:
+        - Tapekeeper Pro bundle - $39
+        - Tapekeeper core - $9.99
+        - Lanternlight Complete Creator Bundle - $39
+        - Blipforge Pro - $29
+        - Lanternlight Loops full pack - $14.99
+        - Lanternlight Tiles full pack - $9.99
+        - Plain-Text Tools supporter bundle - $19
+    validations:
+      required: true
+  - type: textarea
+    id: delivery
+    attributes:
+      label: Delivery contact
+      description: Where should the zip be sent after payment (e.g. an email address you are happy to post here, or name a private channel to arrange in this thread)?
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+    validations:
+      required: false
