@@ -1,0 +1,42 @@
+name: Agent Memory Audit intake
+description: Start a fixed-scope Agent Memory Audit ($49 founding, first 5 / $149 standard, 48h written report)
+title: "[Agent Memory Audit] "
+labels: ["agent-memory-audit"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fixed scope, written report, 48-hour turnaround from acceptance and receipt of materials.
+        Full offer: https://github.com/Eldridge-Frost/EldridgeFrost-shop/blob/main/AGENT-MEMORY-AUDIT.md
+        Do NOT paste secrets or API keys anywhere in this issue. None are needed.
+        Payment is PayPal on acceptance, details exchanged after acceptance - no payment address is published.
+  - type: textarea
+    id: building
+    attributes:
+      label: What are you building?
+      description: Agent/companion type, who uses it, how long sessions/memory need to last.
+    validations:
+      required: true
+  - type: textarea
+    id: materials
+    attributes:
+      label: Repo / docs / sample transcript / memory files
+      description: Links to repo or memory-system docs, plus a sample transcript and/or the stored memory format (redacted as you like). No secrets, no API keys.
+    validations:
+      required: true
+  - type: textarea
+    id: pain
+    attributes:
+      label: Where does memory hurt most?
+      description: Drift, paraphrased recall, lost corrections, handoff identity, slow time-to-first-memory - or describe your own.
+    validations:
+      required: false
+  - type: dropdown
+    id: tier
+    attributes:
+      label: Tier
+      options:
+        - Founding $49 (first 5, if a slot is open)
+        - Standard $149
+    validations:
+      required: true
