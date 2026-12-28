@@ -2,7 +2,7 @@
 
 Tools, sounds, tiles and companions built by Jack Stone — procedural DSP instead of samples, plain-text data you own instead of accounts, memory machinery instead of a chat window that forgets you.
 
-**Buy / support:** full paid editions live on itch.io (links below). Products marked *coming to itch* have a **free sampler to download right now** from the [samplers release](https://github.com/Eldridge-Frost/EldridgeFrost-shop/releases/tag/samplers-2026-12-27); the full version follows on itch. Want to support the work before then: [GoFundMe](https://gofund.me/53cd59720).
+**Buy / support:** some full paid editions are live on itch.io (links below). The bundles marked *assembled — order now* are finished, verified zips that are not on itch yet (itch login is currently blocked on our side): [open a bundle-order issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose) naming the bundle, payment is **PayPal on acceptance** (details exchanged after acceptance, no payment address is published), and the zip is sent after payment. The same bundles go on itch at the same prices when the itch login route clears. **Free samplers/demos download right now** from the [samplers release](https://github.com/Eldridge-Frost/EldridgeFrost-shop/releases/tag/samplers-2026-12-27) — try before you buy. Want to support the work another way: [GoFundMe](https://gofund.me/53cd59720).
 
 ---
 
@@ -11,29 +11,29 @@ Tools, sounds, tiles and companions built by Jack Stone — procedural DSP inste
 ### Blipforge Pro — forge game SFX from pure math · $29 full, free demo now
 One HTML file, DSP synthesis only — no samples, no generative audio model, no cloud. **Pro edition:** 18 recipes, batch-forge 12 variants at once, 44.1kHz mono WAV + ZIP export, plain-text presets, royalty-free commercial use, plus 3 matched recipe packs (18 ready-to-paste presets) and a short sound-design guide. **Free demo:** 4 recipes, single WAV export.
 - Free demo: [blipforge-free.html](https://github.com/Eldridge-Frost/EldridgeFrost-shop/releases/download/samplers-2026-12-27/blipforge-free.html) · [blipforge-free-web.zip](https://github.com/Eldridge-Frost/EldridgeFrost-shop/releases/download/samplers-2026-12-27/blipforge-free-web.zip)
-- Pro edition ($29 minimum, pay-what-you-want above that): *coming to itch.io* — also included in the Lanternlight Complete Creator Bundle below
+- Pro edition ($29): *assembled — order now* via [open a bundle-order issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose) (PayPal on acceptance, zip sent after payment; itch listing follows when login clears) — also included in the Lanternlight Complete Creator Bundle below
 
 ### Lanternlight Loops — 16 seamless game music loops · $14.99 full, free sampler now
 16 seamless 8-bar loops across 4 moods — Cozy Village 92 BPM, Night Garden 76, Retro Arcade 132, Dungeon Depths 84 — in WAV + OGG. Sample-exact loop length, reverb/delay tails wrapped around the seam so the loop point doesn't click or cut. DSP-synthesized, seeded, no samples. Royalty-free commercial licence.
 - Free sampler (4 full loops): [lanternlight-loops-free-sampler.zip](https://github.com/Eldridge-Frost/EldridgeFrost-shop/releases/download/samplers-2026-12-27/lanternlight-loops-free-sampler.zip)
-- Full pack ($14.99 minimum PWYW): *coming to itch.io* — or in the Lanternlight Complete Creator Bundle below
+- Full pack ($14.99): *assembled — order now* via [open a bundle-order issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose) (PayPal on acceptance) — or in the Lanternlight Complete Creator Bundle below
 
 ### Lanternlight Tiles — 64 procedural 32×32 tiles · $9.99 full, free sampler now
 64 code-drawn 32×32 tiles: 16 terrains × 4 variants, a 256×256 sheet plus individual PNGs and a scene preview, ready for Godot / Tiled / Unity. Seeded generator, no generative image model, no third-party art.
 - Free sampler (4 tiles): [lanternlight-tiles-free-sampler.zip](https://github.com/Eldridge-Frost/EldridgeFrost-shop/releases/download/samplers-2026-12-27/lanternlight-tiles-free-sampler.zip)
-- Full pack ($9.99 minimum PWYW): *coming to itch.io* — or in the Lanternlight Complete Creator Bundle below
+- Full pack ($9.99): *assembled — order now* via [open a bundle-order issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose) (PayPal on acceptance) — or in the Lanternlight Complete Creator Bundle below
 
 ### Lanternlight SFX — 444 code-synthesized sounds · $4.99, live now
 444 procedural sounds in WAV + OGG — UI, impacts, pickups, ambience — synthesized by code, not recorded or sampled.
 - Buy: https://eldridgefrost.itch.io/lanternlight-sfx
 
-### Lanternlight Complete — Creator Bundle · $39, coming to itch
+### Lanternlight Complete — Creator Bundle · $39, assembled — order now
 A whole game's sound and tiles with zero sample-clearance risk: **444 SFX + 16 seamless loops + 64 tiles + Blipforge Pro** (forge the rest in the same voice), one creator licence for the whole bundle (royalty-free, no attribution, team-internal sharing), and an integration guide for Godot / Unity / Tiled / web. Every sound is original math — oscillators, FM bells, filtered noise; no samples, no recordings, no generative audio/image model. Bought separately the parts are $58.97; the bundle is $39. Free samplers of each pack and the Blipforge demo are in the release above — try before the bundle.
-- Creator Bundle ($39 minimum PWYW): *coming to itch.io*
+- Creator Bundle ($39): *assembled — order now* via [open a bundle-order issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose) (PayPal on acceptance, zip sent after payment; itch listing follows when login clears). Note: Lanternlight SFX above is also sold separately on itch for $4.99 and is included in this bundle.
 
-### Tapekeeper — solo oracle that remembers · $9.99 core / $39 Pro bundle, coming to itch
+### Tapekeeper — solo oracle that remembers · $9.99 core / $39 Pro bundle, assembled — order now
 Other oracles roll and forget. Tapekeeper keeps the tape: pins, stars, a grudges/gifts ledger, and corrections that supersede old facts without deleting them. Oracle answers are pinned to the question, and your whole campaign exports as one plain-text file you own. Browser-try + offline single file, no account. **Pro bundle ($39):** the app plus a memory-design guide (the one-record / pins / stars / mixtape method) and a campaign pack of 3 importable starter tapes that begin mid-debt.
-- Core ($9.99) and Pro bundle ($39): *coming to itch.io*
+- Core ($9.99) and Pro bundle ($39): *assembled — order now* via [open a bundle-order issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose) (PayPal on acceptance, zip sent after payment; itch listing follows when login clears)
 
 ---
 
@@ -42,12 +42,12 @@ Other oracles roll and forget. Tapekeeper keeps the tape: pins, stars, a grudges
 ### Streakkeeper — habit streaks that forgive · $0 minimum, $9.99 suggested
 Freeze tokens you earn every 7-day milestone (cap 3, auto-covers a missed yesterday), repair-yesterday instead of a dead streak, weekly review, plain-text export/import you own, localStorage, no account, no sliders, no popups.
 - Download the complete tool: [streakkeeper.html](https://github.com/Eldridge-Frost/EldridgeFrost-shop/releases/download/samplers-2026-12-27/streakkeeper.html) · [streakkeeper-web.zip](https://github.com/Eldridge-Frost/EldridgeFrost-shop/releases/download/samplers-2026-12-27/streakkeeper-web.zip)
-- Supporter edition: *coming to itch.io* — or support via [GoFundMe](https://gofund.me/53cd59720)
+- Supporter edition: the $19 Plain-Text Tools supporter bundle (Streakkeeper + Nightfield + guide) is *assembled — order now* via [open a bundle-order issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose) (PayPal on acceptance); the complete tool above stays free. Or support via [GoFundMe](https://gofund.me/53cd59720)
 
 ### Nightfield — generative sleep & focus soundscapes · $0 minimum, $9.99 suggested
 Six layers synthesized live by WebAudio DSP — rain, wind, ocean, hearth fire, night crickets, deep tone — with 0–5 steppers (no sliders), 5 presets, sleep-timer chips (off/15/30/45/60/90) with fade-out, night streak + minutes, plain-text mix export/import. No recordings, no samples, no account.
 - Download the complete tool: [nightfield.html](https://github.com/Eldridge-Frost/EldridgeFrost-shop/releases/download/samplers-2026-12-27/nightfield.html) · [nightfield-web.zip](https://github.com/Eldridge-Frost/EldridgeFrost-shop/releases/download/samplers-2026-12-27/nightfield-web.zip)
-- Supporter edition: *coming to itch.io* — or support via [GoFundMe](https://gofund.me/53cd59720)
+- Supporter edition: the $19 Plain-Text Tools supporter bundle (Streakkeeper + Nightfield + guide) is *assembled — order now* via [open a bundle-order issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose) (PayPal on acceptance); the complete tool above stays free. Or support via [GoFundMe](https://gofund.me/53cd59720)
 
 ### Emberwick — cozy merge-2 night garden · $0 minimum, $4.99 suggested, live now
 5×5 board, kindle/energy with offline refill, a merge chain of 12 original stages, lantern orders, daily streak, collection album, plain-text save export/import. The shop inside never charges.
@@ -75,8 +75,8 @@ Reveries / WiseGuy / NeuTTS are **free** — the itch price is a supporter price
 
 ## How buying works
 - **Live on itch** (Emberwick, Lanternlight SFX, Reveries, WiseGuy, NeuTTS): buy/download at the itch links above.
-- **Coming to itch** (Tapekeeper $9.99 / Pro bundle $39, Lanternlight Complete Creator Bundle $39, Blipforge Pro $29, Lanternlight Loops $14.99, Lanternlight Tiles $9.99): download the free sampler/demo from the [release](https://github.com/Eldridge-Frost/EldridgeFrost-shop/releases/tag/samplers-2026-12-27) now; full editions land on itch next. The paid files are deliberately *not* in the free release.
-- **Complete PWYW tools** (Streakkeeper, Nightfield): the full HTML is in the release, $0 minimum — pay the $9.99 suggested, or the $19 Plain-Text Tools supporter bundle (both tools + guide), via itch when it lands, or [GoFundMe](https://gofund.me/53cd59720) now. The free versions stay free.
+- **Assembled — order now** (Tapekeeper $9.99 / Pro bundle $39, Lanternlight Complete Creator Bundle $39, Blipforge Pro $29, Lanternlight Loops $14.99, Lanternlight Tiles $9.99, Plain-Text Tools supporter bundle $19): the paid zips are finished and verified but not on itch yet, because itch login is currently blocked on our side. Open a [bundle-order issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose) naming what you want; if accepted, payment is PayPal on acceptance (details exchanged then — no payment address is published, no checkout link), and the zip is sent after payment. This is not an instant download. The same products go on itch at the same prices when the itch login route clears. Download the free sampler/demo from the [release](https://github.com/Eldridge-Frost/EldridgeFrost-shop/releases/tag/samplers-2026-12-27) now; the paid files are deliberately *not* in the free release.
+- **Complete PWYW tools** (Streakkeeper, Nightfield): the full HTML is in the release, $0 minimum, $9.99 suggested. The $19 Plain-Text Tools supporter bundle (both tools + guide in one zip) is assembled and orderable as above, or support via [GoFundMe](https://gofund.me/53cd59720). The free versions stay free — nobody is locked out.
 
 AI disclosure, plainly: these products were built with AI-written code. Audio is DSP-synthesized (no generative audio model, no samples), tiles are code-drawn (no generative image model). QA is headless and stated per product in its launch packet — not phone-tested unless said.
 
