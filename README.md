@@ -35,6 +35,21 @@ A whole game's sound and tiles with zero sample-clearance risk: **444 SFX + 16 s
 Other oracles roll and forget. Tapekeeper keeps the tape: pins, stars, a grudges/gifts ledger, and corrections that supersede old facts without deleting them. Oracle answers are pinned to the question, and your whole campaign exports as one plain-text file you own. Browser-try + offline single file, no account. **Pro bundle ($39):** the app plus a memory-design guide (the one-record / pins / stars / mixtape method) and a campaign pack of 3 importable starter tapes that begin mid-debt.
 - Core ($9.99) and Pro bundle ($39): *assembled — order now* via [open a bundle-order issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose) (PayPal on acceptance, zip sent after payment; itch listing follows when login clears)
 
+### Palette Ledger — Aseprite color census · $9.99 full, free lite now
+Every color in your sprite, accounted for: per-layer/per-frame census, near-duplicate merge into the most-used shade inside one Undo with a receipt of exactly what changed, unused palette entries by index, .gpl/.pal export with pixel counts. Mock-harness tested (full 50/50, lite 21/21); not verified in the real Aseprite editor — stated plainly.
+- Free lite (census only): [palette-ledger-lite-free.zip](https://github.com/Eldridge-Frost/EldridgeFrost-shop/releases/download/samplers-2026-12-27-night/palette-ledger-lite-free.zip)
+- Full ($9.99): *assembled — order now* via [bundle-order issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose) (PayPal on acceptance)
+
+### Frame Ledger — Aseprite animation frame census · $9.99 full, free lite now
+Every frame accounted for: duration census (total, effective fps, min/median/mean/max), holds (consecutive identical drawings eating slots), duplicate signatures, timing outliers vs median, a retime plan to a target fps preserving relative timing and exact total, CSV export with start times. Read-only, never rewrites your sprite. Mock-harness tested (full 11/11, lite 8/8); not verified in real Aseprite.
+- Free lite (census + holds + duplicates): [frame-ledger-lite-free.zip](https://github.com/Eldridge-Frost/EldridgeFrost-shop/releases/download/samplers-2026-12-28/frame-ledger-lite-free.zip)
+- Full ($9.99), or Palette + Frame Ledger bundle ($14.99): *assembled — order now* via [bundle-order issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose)
+
+### Nightfield Shaders — 12 Godot 4 pixel-art night shaders · $14.99 full, free sampler now
+Palette-lock Bayer dither so gradients stop banding, dither dissolves, one-pixel outlines, hit flash, spectral flicker, water shimmer, heat haze, whole-pixel chromatic offset, CRT scanlines, lantern glow, night vignette, procedural rain. Every uniform documented. Static/headless QA only, not run in Godot editor — stated plainly.
+- Free sampler (3 shaders): [nightfield-shaders-free-sampler.zip](https://github.com/Eldridge-Frost/EldridgeFrost-shop/releases/download/samplers-2026-12-27-night/nightfield-shaders-free-sampler.zip)
+- Full ($14.99): *assembled — order now* via [bundle-order issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose)
+
 ---
 
 ## Small tools that respect your data (complete, pay-what-you-want)
