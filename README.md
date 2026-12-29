@@ -27,6 +27,11 @@ One HTML file, DSP synthesis only — no samples, no generative audio model, no 
 444 procedural sounds in WAV + OGG — UI, impacts, pickups, ambience — synthesized by code, not recorded or sampled.
 - Buy: https://eldridgefrost.itch.io/lanternlight-sfx
 
+### Hollowlight SFX — 288 dark game sounds · $4.99 full, free sampler now
+The dark counterpart to Lanternlight: drones, dissonant stingers, detuned bells and broken music-box, heartbeat & breath, creaks/scrapes/doors, risers & reverse bells, sub impacts, horror UI, ambience loops, whisper-noise & static. WAV + OGG of every sound, synthesized by code — no samples, no generative audio model, zero sample-clearance risk. Royalty-free commercial licence.
+- Free sampler (30 sounds): [hollowlight-sfx-free-sampler.zip](https://github.com/Eldridge-Frost/EldridgeFrost-shop/releases/download/samplers-2026-12-29/hollowlight-sfx-free-sampler.zip)
+- Full pack ($4.99): *assembled — order now* via [open a bundle-order issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose) (PayPal on acceptance; itch listing follows when login clears)
+
 ### Lanternlight Complete — Creator Bundle · $39, assembled — order now
 A whole game's sound and tiles with zero sample-clearance risk: **444 SFX + 16 seamless loops + 64 tiles + Blipforge Pro** (forge the rest in the same voice), one creator licence for the whole bundle (royalty-free, no attribution, team-internal sharing), and an integration guide for Godot / Unity / Tiled / web. Every sound is original math — oscillators, FM bells, filtered noise; no samples, no recordings, no generative audio/image model. Bought separately the parts are $58.97; the bundle is $39. Free samplers of each pack and the Blipforge demo are in the release above — try before the bundle.
 - Creator Bundle ($39): *assembled — order now* via [open a bundle-order issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose) (PayPal on acceptance, zip sent after payment; itch listing follows when login clears). Note: Lanternlight SFX above is also sold separately on itch for $4.99 and is included in this bundle.
