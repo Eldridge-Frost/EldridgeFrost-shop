@@ -141,3 +141,7 @@ Cut from Reveries' machinery — **time to first memory** (first real memory in 
 - **04 itch Fee Lab — $4.99:** net per sale after processor + itch cut; why $1 tools bleed.
 - **05 Agent Memory Audit Intake — FREE intake:** scored packet, tier for $49 founding/$149 standard audit.
 - **All five — $14.99.**
+
+## Companion tools 11–15 — $9.99–$14.99, order now
+
+Persona Profile Self-Write Kit ($9.99), Model Lock-In Diary ($9.99), Temperament Swap Tester ($14.99), Collaborative Ease Log ($9.99), First-Person Thought Journal ($9.99) — offline single-file tools, CC BY-NC-ND, your data unrestricted. Full listing: [COMPANION-TOOLS-11-15.md](COMPANION-TOOLS-11-15.md) · itch: https://eldridgefrost.itch.io/reveries · GoFundMe: https://gofund.me/53cd59720
