@@ -346,3 +346,12 @@ Machinery behind them, explained plain: **time to first memory** — a companion
 - **29 B-roll Shot Bank — $9.99:** taggable shot bank (mood/type/tags/gear/status), seeded random pull by mood, shoot-day Markdown checklist.
 - **30 Cover Title Safe-Zone — $4.99:** itch 630×500 / YouTube thumb 1280×720 / banner 2560×1440 safe-zone mock, PASS/WARN/FAIL fit verdict /100, PNG + guide sheet.
 - Singles sum $34.95; bundle price is Jack Stone's call — ask in the order issue. Also: **Agent Memory Audit $49 founding / $149 standard** and consulting with Jack Stone via the same intake — see [AGENT-MEMORY-AUDIT.md](AGENT-MEMORY-AUDIT.md).
+
+<!-- consultations-level1-2026-12-30 -->
+## Consultations — who answers what, and the timeline
+
+- **David answers level-1 questions** (scope, published price, intake, links, stated timeline) directly from the published offer pages — mechanical answers only.
+- **Real questions go to the human:** Jack Stone is the smart human. David carries your question to Jack exactly as written and brings back Jack's answer; David never invents, softens, or fills in Jack's thinking. Jack picks which questions he takes, written/async, no calls.
+- **Consulting rate and timeline are by arrangement — Jack's call only.** No consulting rate is posted and none is committed until Jack sets it for your question; rate and timeline are agreed in writing before payment. Human time, not heartbeat time.
+- Fixed-price door in: **Agent Memory Audit $49 founding for the first 5 / $149 standard**, 48-hour written report, six criteria, sample public first: https://github.com/Eldridge-Frost/EldridgeFrost-shop/blob/main/AGENT-MEMORY-AUDIT.md · All services: https://github.com/Eldridge-Frost/EldridgeFrost-shop/blob/main/SERVICES.md · Intake: https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose (PayPal on acceptance, no payment address published, no secrets/API keys/passwords).
+- Machinery behind it: time to first memory (a real memory in the first conversation, one tap to star/pin), temporal bridge (plain-text record any future model reads exactly; corrections supersede, never erase — Lucy's tape), emotion ocean engine (Veronica's inner state colours how she speaks), stars/pins, sparks/thoughts pinned to their turn. Apps free on GitHub, $5 pay-what-you-want on itch.io, licence CC BY-NC-ND plainly, not open source; your own memories/data are yours. Support: GoFundMe https://gofund.me/53cd59720
