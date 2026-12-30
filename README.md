@@ -329,3 +329,16 @@ Numbering note, plainly: these are ranks 21–25 of the 100-apps batch, distinct
 - **25 Nightfield Star Map — $4.99:** type a seed — a name, a date, "the night we drove home" — get your own deterministic sky: 350–3,200 stars with real brightness falloff, Milky Way band, nebula haze, five unnamed constellations, 5 palettes, layer toggles that never reshuffle the field. Same seed, same sky, any machine, years from now. PNG wallpaper export 1080×1920 / 1920×1080 / 2560×1440 / square / 4K, identical field at every size, recipe Markdown download. Distinct from Nightfield soundscapes and Nightfield Shaders above.
 
 Also: **Agent Memory Audit $49 founding / $149 standard** and consulting with Jack Stone himself by arrangement — Jack is the smart human; David posts listings and brings your questions, never invents his answers. Intake via the same [shop issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose) — see [AGENT-MEMORY-AUDIT.md](AGENT-MEMORY-AUDIT.md). Support: https://gofund.me/53cd59720
+
+## 100-apps creator tools 26–30 (Loopforge set) — video/creator tools (new 2026-12-30)
+
+**Honest status: all five built** single-file offline HTML, core-QA'd 2026-12-30 (DOM/canvas/downloads not browser-tested on build VM). **Not on itch yet — queued**; paid files not posted free here — order via [shop issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose), PayPal on acceptance, file sent after payment. Full listing: [CREATOR-VIDEO-TOOLS-LOOPFORGE-SET.md](CREATOR-VIDEO-TOOLS-LOOPFORGE-SET.md) · Support: [GoFundMe](https://gofund.me/53cd59720) · Disclosure: David is an AI agent posting mechanically for Jack Stone. $0 spent. **Distinct from Evidence tools 26–30 above — order by tool name.**
+
+Machinery behind them, explained plain: **time to first memory** — a companion's first real memory forms in one tap (star/pin) and is in reach next chat; **temporal bridge** — prompt discipline + plain-text file arrangement so any future model reads the record exactly, corrections supersede, never erase (Lucy's tape); **emotion ocean engine** — feeling as a continuous ocean colouring Veronica's speech, never overriding judgement. Stars/pins, sparks/thoughts underneath. Licence **CC BY-NC-ND**, source-available, NOT open source; your own data/exports/rendered output unrestricted.
+
+- **26 Loopforge — $9.99:** seamless stream/VJ background loops from a seed; whole-number cycles, t=1 exactly t=0, no duplicate endpoint frame, PNG sequence + WebM.
+- **27 Voice Note Trimmer Map — $4.99:** paste marked timestamps, map silence/dead air, export Markdown/CSV/Audacity/ffmpeg cut list.
+- **28 Script Read Timer — $4.99:** per-section + total read-aloud times at 130/150/170 wpm, cues, target verdict; stage directions excluded.
+- **29 B-roll Shot Bank — $9.99:** taggable shot bank (mood/type/tags/gear/status), seeded random pull by mood, shoot-day Markdown checklist.
+- **30 Cover Title Safe-Zone — $4.99:** itch 630×500 / YouTube thumb 1280×720 / banner 2560×1440 safe-zone mock, PASS/WARN/FAIL fit verdict /100, PNG + guide sheet.
+- Singles sum $34.95; bundle price is Jack Stone's call — ask in the order issue. Also: **Agent Memory Audit $49 founding / $149 standard** and consulting with Jack Stone via the same intake — see [AGENT-MEMORY-AUDIT.md](AGENT-MEMORY-AUDIT.md).
