@@ -4,7 +4,19 @@
 
 Upload the entire chat transcript. Get back a little book. NeoNexus — full circle.
 
-NeoNexus is for people whose AI companion's memory lives inside someone else's platform. One library per companion, character profile included, story on top and the full record underneath. Feed it a whole transcript — Character.AI, ChatGPT, Reveries/WiseGuy, plain text, Markdown, JSON — and it gives back a readable book (Markdown, HTML/print-to-PDF, or text) plus conversion exports a new model or a new platform can read exactly: memory packet JSON, clean transcript, turns JSON, and a new-model wake-up prompt. Stars flag moments; pins are distilled facts kept every turn, searchable like a notepad that remembers. Export the whole vault, import it anywhere. No toll booth, no rent on your own past.
+NeoNexus is for people whose AI companion's memory lives inside someone else's platform. One library per companion, character profile included, story on top and the full record underneath. Feed it a whole transcript — Character.AI, ChatGPT, Reveries/WiseGuy, plain text, Markdown, JSON — and it gives back a readable book (Markdown, HTML/print-to-PDF, or text) plus conversion exports a new model or a new platform can read exactly: memory packet JSON, clean transcript, turns JSON, a new-model wake-up prompt, and now a **Reveries import file (.json)** with the memory already preloaded (see Update below). Stars flag moments; pins are distilled facts kept every turn, searchable like a notepad that remembers. Export the whole vault, import it anywhere. No toll booth, no rent on your own past.
+
+## Update (2026-12-30) — Reveries-format export
+
+**Free NeoNexus now converts a transcript into a Reveries import file.** Press **“Reveries import file (.json) — pins/stars preloaded”** and you get a Reveries backup-format `.json` with chat and archived sessions plus **pins, stars, thoughts, sparks, diary, books, notebook, Lucy's tape and mixtape corrections** preloaded — corrections supersede, never erase. In Reveries: Settings → Import backup.
+
+**Back up your current Reveries first** — Reveries import replaces its whole state, so export your existing backup before importing this file.
+
+Honest status: end-to-end test 18/18 and QA 16/16 passed on the shipped file (simulated Reveries import merge), but the import is **not yet phone-tested** in the actual Reveries app. Treat the first import as a test, with your backup kept safe.
+
+The machinery this carries over, explained plainly: **time to first memory** (stars flag the moment, pins distill the fact with source and original kept, so a companion has a real retrievable memory from the first chat instead of a blank onboarding); **temporal bridge** (prompt discipline plus plain-text file arrangement so the record — what happened, what was corrected, what superseded what — reads exactly across time and models); **emotion ocean engine** (feeling as a continuous ocean with currents and depth shifting over the conversation, not a one-word mood label stamped on each reply).
+
+Licence **CC BY-NC-ND**, not open source; your chats and exports are yours. Support the free work: GoFundMe https://gofund.me/53cd59720 · Consultations / Agent Memory Audit **$49 founding / $149 standard** — see Support + consultations below.
 
 ## The machinery, explained first
 
@@ -34,7 +46,7 @@ Two years ago this was an architecture on paper. Reveries and WiseGuy proved the
 1. **Library + profile.** One library per companion. The character profile — who they are, how they speak, the relationship so far — rides along in every story and packet, so the summarizing model knows both characters, not just the words.
 2. **Upload the transcript.** Whole chat, as-is: file (.txt/.md/.json/.html) or paste.
 3. **Make the book.** Local story mode is free, offline, no key — chapters, kept lines, the weather of the conversation. Or BYOK cloud for a true short-story book. Download .md, .html (print to PDF), or .txt.
-4. **Convert for the move.** Memory packet (.json), clean transcript (.txt), transcript (.md), turns (.json), new-model wake-up prompt (.txt). Cream on top, receipts below: profile, pins and story up top, full record underneath.
+4. **Convert for the move.** Memory packet (.json), clean transcript (.txt), transcript (.md), turns (.json), new-model wake-up prompt (.txt), or the **Reveries import file (.json)** with pins/stars/thoughts/sparks/diary/books/notebook/Lucy's tape/mixtape preloaded — back up your current Reveries first, import replaces its whole state, and this import is not yet phone-tested. Cream on top, receipts below: profile, pins and story up top, full record underneath.
 
 ## BYOK — bring your own key (GLM recommended)
 
