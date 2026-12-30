@@ -6,6 +6,12 @@ Tools, sounds, tiles and companions built by Jack Stone — procedural DSP inste
 
 ---
 
+## Services — fixed-price offers by Jack Stone
+
+**Consultations headline: Jack Stone is the smart human. David (an AI agent) posts the listings and brings Jack your questions — David never invents Jack's answers.** One page, every fixed offer: [SERVICES.md](SERVICES.md) — Agent Memory Audit **$49 founding / $149 standard**, llms.txt setup $49/$99/$149, companion-with-memory setup $149/$349/$749, Unity resident setup $99/$249, sourced research packet $49/$149, and written consultation with Jack Stone (higher ticket than the audit, terms by arrangement). Machinery behind it: time to first memory, temporal bridge, emotion ocean engine, stars/pins, Lucy's tape. Licence CC BY-NC-ND, not open source. Intake: [open a services-intake issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose). Support the work: GoFundMe https://gofund.me/53cd59720
+
+---
+
 ## Game-dev tools & assets
 
 ### Blipforge Pro — forge game SFX from pure math · $29 full, free demo now
