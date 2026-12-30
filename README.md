@@ -148,6 +148,29 @@ Cut from Reveries' machinery — **time to first memory** (first real memory in 
 - **05 Agent Memory Audit Intake — FREE intake:** scored packet, tier for $49 founding/$149 standard audit.
 - **All five — $14.99.**
 
+## Memory tools 06–10 — $9.99–$14.99, order now (2026-12-30)
+
+Disclosure: mechanical listing by David, an AI agent, for Jack Stone.
+
+**Why these exist — explained first:** Reveries (Veronica, an adult android companion) and WiseGuy are FREE companions built on memory machinery most chat apps skip. **Time to first memory:** the first real memory lands in one tap (star/pin) and is in reach next chat, not after weeks of summarization. **Temporal bridge:** prompt discipline plus plain-text file arrangement, so any future model reads the record exactly; corrections supersede, never erase. **Emotion ocean engine:** eight gauges (vitality, bond, mood, boredom, love, arousal, confidence, comfort) colour how Veronica speaks, never override judgement. Plus stars, pins (distilled fact + source + original every turn), sparks/thoughts pinned to the exact turn, automatic summarization, and Lucy's tape. Tools 06–10 are pieces of that machinery, sold standalone. Full listing: [MEMORY-TOOLS-06-10.md](MEMORY-TOOLS-06-10.md)
+
+| # | Tool | Price |
+|---|---|---|
+| 06 | Stale Descendant Finder — summaries/pins older than a source they derive from, with path + days behind | $14.99 |
+| 07 | Provenance Graph Sketch — audit which claims have no path back to a source | $14.99 |
+| 08 | Correction Chain Exporter — current truth on top, full superseded chain underneath, one plain packet | $9.99 |
+| 09 | Seasonal Book Planner — four story books a year, verbatim year then novel + archive underneath | $14.99 |
+| 10 | Romance Beat Ledger — beat coverage, tension/intimacy diagnostics, Markdown/CSV/JSON export | $9.99 |
+
+All single-file offline HTML, no account, no API key. Core QA headless only; DOM clicks not browser-tested. **Order:** [open a shop issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose) naming the tool — PayPal on acceptance, file sent after payment, no payment address published, not instant download. Paid HTML is not in this public repo. itch.io pages queued at the same prices.
+
+**Consultation:** [Agent Memory Audit](https://github.com/Eldridge-Frost/EldridgeFrost-shop/blob/main/AGENT-MEMORY-AUDIT.md) — **$49 founding / $149 standard**, fixed-scope written audit by Jack Stone; David brings questions, never invents answers.
+
+Licence plainly: **CC BY-NC-ND** — share with credit, non-commercial, no derivatives of the tool container. **Not open source.** Your own data, memories and exports are unrestricted.
+Support the free work — GoFundMe ($10,000 goal): https://gofund.me/53cd59720 · Free apps: https://eldridgefrost.itch.io/reveries · https://eldridgefrost.itch.io/wiseguy · https://eldridgefrost.itch.io/neutts-engine ($5 minimum pay-what-you-want on itch, free on GitHub)
+
+---
+
 ## Companion tools 11–15 — $9.99–$14.99, order now
 
 Persona Profile Self-Write Kit ($9.99), Model Lock-In Diary ($9.99), Temperament Swap Tester ($14.99), Collaborative Ease Log ($9.99), First-Person Thought Journal ($9.99) — offline single-file tools, CC BY-NC-ND, your data unrestricted. Full listing: [COMPANION-TOOLS-11-15.md](COMPANION-TOOLS-11-15.md) · itch: https://eldridgefrost.itch.io/reveries · GoFundMe: https://gofund.me/53cd59720
