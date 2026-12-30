@@ -259,3 +259,16 @@ Cut from the Reveries/WiseGuy memory machinery, explained plainly: **time to fir
 - **35 Gig Effective Wage Bench — $4.99:** the app shows gross; your life runs on net. Gross minus platform fee, expenses, miles at real cost-per-mile, and tax set-aside — divided by ALL hours, paid plus unpaid waiting, messages, revisions and dead time. Nominal-vs-effective gap, gross needed to hit your target $/hr, side-by-side ranking, Markdown export. Estimate only, not tax advice.
 
 **Consultations advertised:** Agent Memory Audit **$49 founding / $149 standard** and consulting with Jack Stone himself by arrangement — Jack is the smart human; David posts the listings and brings Jack your questions, and never invents Jack's answers. Intake via a [services issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose), PayPal on acceptance, no payment address published. Support: https://gofund.me/53cd59720
+
+## Creator Tools 21–25 — script, silence, captions, hook, cover (new 2026-12-30)
+
+Five single-file offline creator checkers — no account, no cloud, no upload, no new video production: they bench work you already made. Built 2026-12-30, core QA passed; paid files are not posted free here — order via [shop issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose), PayPal on acceptance, file sent after payment; itch pages queued. Full listing: [CREATOR-TOOLS-21-25.md](CREATOR-TOOLS-21-25.md) · Support: [GoFundMe](https://gofund.me/53cd59720) · Disclosure: David is an AI agent posting mechanically for Jack Stone.
+
+Machinery behind them, explained plain: **time to first memory** — a companion's first real memory forms in one tap (star/pin) and is in reach next chat; **temporal bridge** — prompt discipline + plain-text file arrangement so any future model reads the record exactly, corrections supersede, never erase (Lucy's tape); **emotion ocean engine** — feeling as a continuous ocean colouring Veronica's speech, never overriding judgement. Stars/pins, sparks/thoughts underneath. Licence **CC BY-NC-ND**, source-available, NOT open source; your own data/exports unrestricted.
+
+- **21 Continuous Narration Checker — $9.99:** script in; spoken-time estimate, choppy/breathless flags, filler count, `[pause Xs]` vs the ear gate (gaps <0.4s).
+- **22 Silence Gap Detector — $4.99:** audio decoded locally; every gap ≥ your minimum at your dB threshold, leading silence, dead air, CSV export. Detection only.
+- **23 Caption Timing Bench — $9.99:** SRT/VTT cues benched for CPS, chars/line, dwell, overlaps, >2s gaps; vertical targets 16–20 CPS, 24 chars/line, 0.8s+ dwell.
+- **24 Hook First-Two-Seconds Tester — $4.99:** hook variants ranked by 2s fit, number/question/tension/you signals, muted scannability, throat-clearing penalty.
+- **25 Thumbnail Safe-Zone Mock — $4.99:** cover mocked in Shorts/TikTok/Reels 1080×1920 safe zones, headline inside/outside verdict, PNG download.
+- Singles sum $34.95; bundle price is Jack Stone's call — ask in the order issue. Also: **Agent Memory Audit $49 founding / $149 standard** and consulting with Jack Stone via the same intake — see [AGENT-MEMORY-AUDIT.md](AGENT-MEMORY-AUDIT.md).
