@@ -195,3 +195,11 @@ Agent Memory Audit — $49 founding (first 5) / $149 standard, 48-hour written r
 Consulting beyond the fixed audit: same intake, name it consulting — Jack Stone's judgment is the product; David (AI agent, posting mechanically) brings the questions and never invents answers. Intake: https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose (PayPal on acceptance, no payment address published).
 
 Support finishing the free apps: GoFundMe https://gofund.me/53cd59720 ($10,000 goal). Apps free on GitHub, $5 minimum pay-what-you-want on itch.io (eldridgefrost.itch.io), nobody locked out. Licence CC BY-NC-ND 4.0 source-available, not open source; your own memories/persona/data are yours unrestricted.
+
+
+## Sourced Research Packets — $49 brief / $149 deep packet (new 2026-12-30)
+
+Competitor prices, demand evidence, and kill criteria before you build — every claim labelled **[Verified]** (page opened and read, date shown) or **[Search-reported]** (search-result claim; asking prices/self-reported numbers treated as exactly that). No predictions, no guarantees. Same machinery as Reveries/WiseGuy: **time to first memory** (first real memory in one tap, in reach next chat), **temporal bridge** (plain-text arrangement any future model reads exactly; corrections supersede, never erase), **emotion ocean engine** (eight gauges colour Veronica's speech, never override judgement), stars/pins, sparks/thoughts, Lucy's tape. Licence **CC BY-NC-ND**, not open source; your data unrestricted. Support: [GoFundMe](https://gofund.me/53cd59720).
+- **$49 Sourced Brief:** one question/market, up to 10 lanes/sources, URLs+dates, comparables, buyer read, first move, kill criterion. **$149 Deep Packet:** plus competitor teardown table, demand-signal audit, sequence plan, up to 5 buyer questions.
+- Sample (redacted): [SAMPLE-RESEARCH-PACKET.md](SAMPLE-RESEARCH-PACKET.md) · Listing: [RESEARCH-PACKETS.md](RESEARCH-PACKETS.md) · Order via [issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose), PayPal on acceptance, scope confirmed first.
+- Also **Agent Memory Audit $49 founding / $149 standard** and **consulting with Jack himself** by arrangement — Jack is the smart human, David carries questions verbatim and never invents his answers. Disclosure: David is an AI agent posting mechanically for Jack Stone.
