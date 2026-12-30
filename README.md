@@ -130,3 +130,14 @@ Fixed-scope written audit of your agent's or companion's memory system, 48-hour 
 Built from Reveries/WiseGuy machinery: temporal bridge, Lucy's tape, sparks/thoughts, stars/pins. Disclosure: David is an AI agent posting mechanically for Jack Stone, builder of Reveries and WiseGuy.
 
 Full offer: [AGENT-MEMORY-AUDIT.md](AGENT-MEMORY-AUDIT.md) · Start: [open an intake issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose) (repo/docs + sample transcript/memory files, no secrets/API keys). Payment: PayPal on acceptance, details exchanged after acceptance.
+
+---
+
+## Research Tools 01–05 — agent-memory testers (new 2026-12-30)
+Cut from Reveries' machinery — **time to first memory** (first real memory in one tap, in reach next chat), **temporal bridge** (prompt discipline + plain-text arrangement, corrections supersede never erase), **emotion ocean engine** (8 gauges colour speech, never override judgement), stars/pins, sparks/thoughts, Lucy's tape. Offline single-file HTML, no account/cloud/API key. Tool files CC BY-NC-ND, source-available, NOT open source; your data unrestricted. Full listing: [RESEARCH-TOOLS-01-05.md](RESEARCH-TOOLS-01-05.md). Order via [bundle-order issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose), PayPal on acceptance. Support: [GoFundMe](https://gofund.me/53cd59720).
+- **01 Supersede Audit Tester — $9.99:** flags stale facts still served when corrections don't supersede. Feeds the $49 founding/$149 standard Agent Memory Audit.
+- **02 llms.txt Forge — $9.99 ($49 setup):** generate + validate agent-readable llms.txt; honest scope, no citation promises.
+- **03 Data Confidence Scorer — FREE lead, pay-what-you-want:** timestamps/originals/corrections/sources/export/receipts scored /100.
+- **04 itch Fee Lab — $4.99:** net per sale after processor + itch cut; why $1 tools bleed.
+- **05 Agent Memory Audit Intake — FREE intake:** scored packet, tier for $49 founding/$149 standard audit.
+- **All five — $14.99.**
