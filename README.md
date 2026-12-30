@@ -57,6 +57,29 @@ Palette-lock Bayer dither so gradients stop banding, dither dissolves, one-pixel
 
 ---
 
+## New single-file tools (2026-12-30) — offline, order now
+
+Five small tools cut from the same machinery as Reveries/WiseGuy. Each is one offline HTML file, no account, no API key, core logic headless-tested 2026-12-30 (DOM/audio not browser-tested, stated plainly). Paid files are not in the free release: [open a bundle-order issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose) naming the tool, PayPal on acceptance, file sent after payment; itch listings at the same prices follow. Support the work: [GoFundMe](https://gofund.me/53cd59720) · itch https://eldridgefrost.itch.io/
+
+### ReceiptChain — corrections supersede, never erase · $9.99
+Hash-chained decision log: correct a price, promise or memory and the correction supersedes the original while the original stays on the record; anyone who quietly edits history breaks verification. Markdown/JSON export.
+
+### Sparkboard — chat transcript in, memory packet out · $9.99
+Paste any AI chat: PIN lines become distilled facts, starred lines become flags, and Sparkboard builds a plain-text temporal-bridge packet — pins first, stars next, full record underneath — any future model can read exactly. Your memories stay your file.
+
+### TokenTicker — know the bill before the cloud sends it · $4.99 / free lead
+Paste prompt and reply: estimated tokens, context-window fill bar, overflow warning, cost per exchange and per month at prices you enter. Nothing sent anywhere.
+
+### Blipforge Single — chiptune SFX, exported as real WAV · $9.99
+Coin, jump, laser, hurt, power-up, blip: six retro presets with pitch-sweep and waveform controls, instant playback, one-click .wav export, no samples. Feeder edition; Blipforge Pro ($29, 18 recipes, batch variants) is listed above.
+
+### Shorts Frame Ledger — Shorts shot lists where the line fits the shot · $9.99
+Plan a Short shot by shot: seconds plus spoken line, automatic speak-time estimate, flags where the line outruns the shot, 60s/3min runtime verdict, Markdown shoot sheet. (Distinct from the Aseprite Frame Ledger above.)
+
+Reveries (Veronica, an android companion in the Loft) is free on GitHub, $5 PWYW on itch: https://github.com/Eldridge-Frost/reveries · https://eldridgefrost.itch.io/reveries — **time to first memory**: one tap star/pin and she has a real memory from the first exchange, in reach next chat. **Temporal bridge**: prompt discipline + plain-text file arrangement any future AI reads exactly; corrections supersede, never erase. **Emotion ocean engine**: Veronica's companion state in the Loft colours her speech, never overrides judgement. Plus stars/pins, sparks/thoughts pinned to the turn, Lucy's tape, automatic summarization. Licence CC BY-NC-ND, plain — not open source.
+
+---
+
 ## Small tools that respect your data (complete, pay-what-you-want)
 
 ### Streakkeeper — habit streaks that forgive · $0 minimum, $9.99 suggested
