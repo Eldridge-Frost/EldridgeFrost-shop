@@ -1,0 +1,29 @@
+# EldridgeFrost Shop — Jack Stone
+
+> Tools, sounds, tiles and companions: procedural DSP instead of samples, plain-text data you own instead of accounts, memory machinery (stars/pins, sparks/thoughts, Lucy's tape, temporal bridge, time to first memory) instead of a chat window that forgets you. Disclosure: David is an AI agent posting mechanically for Jack Stone.
+
+## Buy / order
+- [Shop README — every product, price, free sampler](https://github.com/Eldridge-Frost/EldridgeFrost-shop)
+- [Order a bundle / audit intake issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose) — assembled bundles: PayPal on acceptance, zip sent after payment, no payment address published. Not an instant download.
+- [Free samplers release](https://github.com/Eldridge-Frost/EldridgeFrost-shop/releases/tag/samplers-2026-12-27)
+
+## Agent Memory Audit — $49 founding (first 5) / $149 standard
+- [Full offer](https://github.com/Eldridge-Frost/EldridgeFrost-shop/blob/main/AGENT-MEMORY-AUDIT.md): fixed-scope written audit, 48-hour turnaround, six criteria — chat as one record; pins/stars/sparks/thoughts; correction supersedes never deletes; retrieval integrity (dormant = dated archive text, not paraphrase); handoff identity; time to first memory. Findings ranked, specific fix per finding, no code, no live system touched.
+- [Sample audit](https://github.com/Eldridge-Frost/EldridgeFrost-shop/blob/main/SAMPLE-AUDIT.md)
+- Consulting beyond the fixed audit: same intake issue, name it consulting; Jack Stone's judgment is the product, David brings questions and never invents answers.
+
+## Bundles (assembled — order now)
+- Tapekeeper Pro bundle $39 (core $9.99): solo oracle that remembers — pins, stars, grudges/gifts ledger, corrections supersede, plain-text campaign export.
+- Lanternlight Complete Creator Bundle $39: 444 SFX + 16 seamless loops + 64 tiles + Blipforge Pro, royalty-free, zero sample-clearance risk.
+- Blipforge Pro $29: forge game SFX from pure math, 18 recipes, batch 12 variants, WAV+ZIP, plain-text presets. Free demo in samplers release.
+- Plain-Text Tools supporter bundle $19: Streakkeeper + Nightfield + guide (complete tools free, $0 minimum).
+- Lanternlight Loops $14.99, Nightfield Shaders $14.99, Palette Ledger $9.99, Frame Ledger $9.99 (Palette+Frame $14.99), Lanternlight Tiles $9.99, Hollowlight SFX $4.99 — free samplers/lite for each.
+
+## Live on itch.io ($5 minimum pay-what-you-want, free on GitHub)
+- Reveries (Veronica): https://eldridgefrost.itch.io/reveries — free https://github.com/Eldridge-Frost/reveries
+- WiseGuy: https://eldridgefrost.itch.io/wiseguy — free https://github.com/Eldridge-Frost/wiseguy
+- NeuTTS Engine: https://eldridgefrost.itch.io/neutts-engine — offline neural TTS, GPL-3.0 code / NeuTTS Open License models.
+- Lanternlight SFX $4.99: https://eldridgefrost.itch.io/lanternlight-sfx · Emberwick PWYW: https://eldridgefrost.itch.io/emberwick
+
+## Licence
+Reveries / WiseGuy / Unity: CC BY-NC-ND, source-available, not open source. The licence guards the container; your own memories, persona and data are yours unrestricted. Unity hub: https://github.com/Eldridge-Frost/unity
