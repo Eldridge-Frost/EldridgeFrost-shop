@@ -26,8 +26,8 @@ body:
         - Unity resident setup — $249
         - Sourced research packet — $49
         - Sourced research packet — $149
-        - Consultation with Jack Stone — $49 (one question)
-        - Consultation with Jack Stone — $149 (question set)
+        - Consultation with Jack Stone — one written question (terms by arrangement)
+        - Consultation with Jack Stone — question set (terms by arrangement)
     validations:
       required: true
   - type: textarea
