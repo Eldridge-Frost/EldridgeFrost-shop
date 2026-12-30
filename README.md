@@ -272,3 +272,16 @@ Machinery behind them, explained plain: **time to first memory** — a companion
 - **24 Hook First-Two-Seconds Tester — $4.99:** hook variants ranked by 2s fit, number/question/tension/you signals, muted scannability, throat-clearing penalty.
 - **25 Thumbnail Safe-Zone Mock — $4.99:** cover mocked in Shorts/TikTok/Reels 1080×1920 safe zones, headline inside/outside verdict, PNG download.
 - Singles sum $34.95; bundle price is Jack Stone's call — ask in the order issue. Also: **Agent Memory Audit $49 founding / $149 standard** and consulting with Jack Stone via the same intake — see [AGENT-MEMORY-AUDIT.md](AGENT-MEMORY-AUDIT.md).
+
+## Evidence tools 26–30 — receipts & checklists (new 2026-12-30)
+
+**Honest status: all five built** as single-file offline HTML, core-QA'd 2026-12-30 (JS syntax + string checks; not browser/phone-tested). **Not on itch yet — itch listings queued**; paid files are not posted free here — order via [shop issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose), PayPal on acceptance, file sent after payment. Full listing: [EVIDENCE-TOOLS-26-30.md](EVIDENCE-TOOLS-26-30.md) · Support: [GoFundMe](https://gofund.me/53cd59720) · Disclosure: David is an AI agent posting mechanically for Jack Stone. $0 spent.
+
+Machinery behind them, explained plain: **time to first memory** — a companion's first real memory forms in one tap (star/pin) and is in reach next chat; **temporal bridge** — prompt discipline + plain-text file arrangement so any future model reads the record exactly, corrections supersede, never erase (Lucy's tape); **emotion ocean engine** — feeling as a continuous ocean colouring Veronica's speech, never overriding judgement. Stars/pins, sparks/thoughts underneath. Licence **CC BY-NC-ND**, source-available, NOT open source; your own data/exports unrestricted.
+
+- **26 Research Packet With Receipts — $19:** question, answer-first summary, claim-by-claim source receipts (publisher/date/access/locator/passage/limits), gaps with owners, client-ready export.
+- **27 Claim Source Card Box — $9.99:** one card per claim — exact wording, primary source, locator, passage, omitted context, narrow finding.
+- **28 Argument Counter Map — $9.99:** Toulmin map + steelman counter, ranked counter types, concede-first reply, second-order rebuttal, strengthen/narrow step.
+- **29 Parasite Pattern Spotter — $9.99:** observation/receipt log from Jack Stone's Parasite Masquerade terms; tick only observed behaviour, count prompts evidence, not a person label.
+- **30 Scapegoat Function Checklist — $9.99:** 10-flag triage — blame convergence vs evidence, vulnerability, alternatives, routing to clear/watch/pause-and-protect.
+- Also: **Agent Memory Audit $49 founding / $149 standard** and consulting with Jack Stone via the same intake — see [AGENT-MEMORY-AUDIT.md](AGENT-MEMORY-AUDIT.md).
