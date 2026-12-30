@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>llms.txt Gap Checker — Free, Offline</title>
+<meta name="description" content="Free offline llms.txt gap checker. Paste your llms.txt, get a score and fix list. No upload, no network fetch, no account.">
+<style>
+  :root{--bg:#0f1115;--card:#171a21;--line:#2a2f3a;--text:#e8eaf0;--muted:#9aa3b2;--accent:#7dd3a8;--warn:#f5c66b;--bad:#f08a8a;--btn:#232833}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+  main{max-width:920px;margin:0 auto;padding:28px 18px 56px}
+  h1{font-size:30px;line-height:1.15;margin:0 0 8px}
+  h2{font-size:19px;margin:26px 0 10px}
+  p{margin:8px 0;color:var(--muted)}
+  .lead{color:var(--text);font-size:17px}
+  .badge{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:13px;color:var(--accent);margin:0 6px 8px 0}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-top:18px}
+  textarea{width:100%;min-height:300px;background:#0b0d11;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:14px;font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;resize:vertical}
+  textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
+  .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+  button{background:var(--btn);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:10px 16px;font-size:15px;cursor:pointer}
+  button:hover{border-color:var(--accent)}
+  button.primary{background:var(--accent);color:#0b1410;border-color:var(--accent);font-weight:700}
+  .score{font-size:52px;font-weight:800;line-height:1}
+  .score small{font-size:18px;color:var(--muted);font-weight:600}
+  .bar{height:12px;background:#0b0d11;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin:12px 0 4px}
+  .bar>i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+  table{width:100%;border-collapse:collapse;margin-top:8px}
+  th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top;font-size:15px}
+  th{color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+  .pass{color:var(--accent);font-weight:700}.partial{color:var(--warn);font-weight:700}.fail{color:var(--bad);font-weight:700}
+  ul{margin:8px 0;padding-left:22px}li{margin:6px 0}
+  code{background:#0b0d11;border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:13px}
+  a{color:var(--accent)}
+  .small{font-size:14px}
+  .hidden{display:none}
+  footer{margin-top:34px;border-top:1px solid var(--line);padding-top:16px}
+  @media(max-width:560px){h1{font-size:24px}.score{font-size:42px}th:nth-child(3),td:nth-child(3){display:none}}
+</style>
+</head>
+<body>
+<main>
+  <span class="badge">Free</span><span class="badge">Offline — runs in your browser</span><span class="badge">No account</span><span class="badge">No upload</span>
+  <h1>llms.txt Gap Checker</h1>
+  <p class="lead">Paste your <code>llms.txt</code> below. Get a score out of 100 and a plain fix list: title, summary, link sections, support links, licence line, and GoFundMe presence.</p>
+  <p class="small">Honest limits: this tool only reads the text you paste. It does <strong>not</strong> fetch your website, check whether links are live, or promise that any AI system will cite you. A good score means the file is complete and readable — nothing more, and that part matters.</p>
+
+  <section class="card" aria-label="Paste your llms.txt">
+    <label for="input"><strong>Your llms.txt</strong></label>
+    <textarea id="input" placeholder="# Your Project Name&#10;&#10;&gt; One or two sentences saying what this is and who it is for.&#10;&#10;## Docs&#10;&#10;- [Getting started](https://example.com/start): how to begin&#10;..." spellcheck="false"></textarea>
+    <div class="row">
+      <button class="primary" id="checkBtn" type="button">Check my llms.txt</button>
+      <button id="sampleGood" type="button">Load a complete example</button>
+      <button id="sampleWeak" type="button">Load a weak example</button>
+      <button id="clearBtn" type="button">Clear</button>
+    </div>
+    <p class="small" id="stats" aria-live="polite"></p>
+  </section>
+
+  <section class="card hidden" id="results" aria-label="Results">
+    <div class="score"><span id="scoreNum">0</span><small> / 100</small></div>
+    <div class="bar" role="progressbar" aria-label="Score" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="barWrap"><i id="barFill"></i></div>
+    <p id="verdict"></p>
+
+    <h2>Checks</h2>
+    <table>
+      <thead><tr><th>Check</th><th>Result</th><th>Points</th><th>What was found</th></tr></thead>
+      <tbody id="checksBody"></tbody>
+    </table>
+
+    <h2>Fix list</h2>
+    <ul id="fixList"></ul>
+
+    <div class="row">
+      <button class="primary" id="exportBtn" type="button">Export report (.md)</button>
+      <button id="copyBtn" type="button">Copy report</button>
+    </div>
+    <p class="small" id="copyMsg" aria-live="polite"></p>
+  </section>
+
+  <section class="card">
+    <h2>What a complete llms.txt looks like</h2>
+    <ul>
+      <li><strong>Title:</strong> one <code># Project Name</code> line at the top.</li>
+      <li><strong>Summary:</strong> a <code>&gt; blockquote</code> right under the title — what it is, who it is for, in plain words.</li>
+      <li><strong>Link sections:</strong> <code>## Docs</code>, <code>## Download</code>, <code>## Support</code> and similar, each with <code>- [Name](https://…): short description</code> links.</li>
+      <li><strong>Support links:</strong> a visible way to help — donate, sponsor, or fund the work. If nobody can find it, nobody can use it.</li>
+      <li><strong>Licence line:</strong> state the licence plainly, e.g. <code>Licence: CC BY-NC-ND 4.0</code>, so readers and machines do not have to guess.</li>
+      <li><strong>GoFundMe:</strong> if you run one, put the direct link in the file — buried links do not get clicked.</li>
+    </ul>
+    <p class="small">Want this done for you — llms.txt written, placed, and checked against your real pages? Setup help is in the packet that came with this tool. No citation promises, ever: anyone promising AI citations is selling you a story.</p>
+  </section>
+
+  <footer>
+    <p class="small">Free tool by Jack Stone. Licence: CC BY-NC-ND 4.0 — share it as-is with credit, no commercial use, no derivatives. Support the work: <a href="https://gofund.me/53cd59720">https://gofund.me/53cd59720</a></p>
+    <p class="small">Works fully offline. Save this single file and open it anywhere — nothing you paste leaves your device.</p>
+    <p class="small">Want it done for you? llms.txt Setup $49 / Setup+Full $99 / Setup+Verify $149 — no citation, ranking, or traffic guarantee, ever: <a href="https://github.com/Eldridge-Frost/EldridgeFrost-shop/blob/main/LLMS-TXT-SETUP.md">LLMS-TXT-SETUP.md</a>. Also: Agent-Memory Audit $49 founding / $149 standard, and consulting with Jack Stone (Jack is the smart human; David brings him your questions and never invents answers): <a href="https://github.com/Eldridge-Frost/EldridgeFrost-shop/blob/main/AGENT-MEMORY-AUDIT.md">AGENT-MEMORY-AUDIT.md</a>. Jack builds Reveries and WiseGuy — time to first memory, stars/pins, sparks, thoughts, Lucy's tape, temporal bridge, Hotline, emotion ocean engine. GoFundMe: <a href="https://gofund.me/53cd59720">https://gofund.me/53cd59720</a></p>
+  </footer>
+</main>
+
+<script>
+"use strict";
+/*CORE_START*/
+function analyzeLlmsTxt(raw) {
+  var text = (raw == null ? "" : String(raw));
+  var lines = text.split(/\r?\n/);
+  var trimmed = text.trim();
+
+  var titleMatch = text.match(/^#\s+(.+?)\s*$/m);
+  var title = titleMatch ? titleMatch[1].trim() : "";
+  var summaryMatch = text.match(/^>\s+(.+?)\s*$/m);
+  var summary = summaryMatch ? summaryMatch[1].trim() : "";
+
+  var sections = [];
+  lines.forEach(function (line) {
+    var m = line.match(/^##\s+(.+?)\s*$/);
+    if (m) sections.push(m[1].trim());
+  });
+
+  var linkRe = /\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)(\s*:\s*(.+))?/g;
+  var links = [];
+  var lm;
+  while ((lm = linkRe.exec(text)) !== null) {
+    links.push({ label: lm[1].trim(), url: lm[2].trim(), desc: lm[4] ? lm[4].trim() : "" });
+  }
+  var described = links.filter(function (l) { return l.desc.length >= 8; }).length;
+  var httpsCount = links.filter(function (l) { return /^https:\/\//i.test(l.url); }).length;
+  var seen = {}, dupes = 0;
+  links.forEach(function (l) { var k = l.url.toLowerCase(); if (seen[k]) dupes++; seen[k] = true; });
+
+  var lower = text.toLowerCase();
+  var supportWords = ["support", "donate", "donation", "sponsor", "patreon", "ko-fi", "kofi", "buy me a coffee", "opencollective", "liberapay", "gofundme", "gofund.me"];
+  var supportHits = supportWords.filter(function (w) { return lower.indexOf(w) !== -1; });
+  var supportSection = sections.some(function (s) { return /support|donate|sponsor|fund/i.test(s); });
+  var supportLink = links.some(function (l) {
+    return /gofund\.me|gofundme|patreon|ko-fi|opencollective|liberapay|sponsor|donate/i.test(l.url + " " + l.label);
+  });
+
+  var licenceMatch = text.match(/(\bCC\s*BY(?:-NC)?(?:-ND)?(?:-SA)?(?:\s*\d\.\d)?\b|\bMIT\b|\bApache(?:\s*2\.0)?\b|\bGPL(?:-3\.0|-2\.0)?\b|\bBSD\b|\bMPL\b|\blicen[cs]e\s*[:\-][^\n]*)/i);
+  var licence = licenceMatch ? licenceMatch[0].trim() : "";
+
+  var gofundme = /gofund\.me\/|gofundme\.com\//i.test(text);
+  var gofundmeMention = /gofundme/i.test(text);
+
+  function check(id, label, max, points, found, fix) {
+    var status = points >= max ? "pass" : (points > 0 ? "partial" : "fail");
+    return { id: id, label: label, max: max, points: points, status: status, found: found, fix: status === "pass" ? "" : fix };
+  }
+
+  var checks = [];
+
+  checks.push(check("title", "Title (H1)", 15,
+    title ? (title.length >= 3 ? 15 : 8) : 0,
+    title ? "#" + " " + title : "No '# Title' line found.",
+    "Add one title line at the very top, e.g. `# Your Project Name`."));
+
+  checks.push(check("summary", "Summary (blockquote)", 15,
+    summary ? (summary.length >= 40 ? 15 : 8) : 0,
+    summary ? summary.slice(0, 140) : "No '> summary' blockquote found.",
+    "Add a `> summary` line under the title: what it is and who it is for, at least a full sentence."));
+
+  checks.push(check("sections", "Link sections (##)", 10,
+    sections.length >= 2 ? 10 : (sections.length === 1 ? 5 : 0),
+    sections.length ? sections.join(", ") : "No '## Section' headings found.",
+    "Group links under at least two `## Section` headings, e.g. `## Docs` and `## Support`."));
+
+  checks.push(check("links", "Links (3+, described)", 15,
+    links.length === 0 ? 0 : Math.min(15, links.length * 3 + Math.min(6, described * 2)),
+    links.length + " link(s), " + described + " with a description, " + httpsCount + " https" + (dupes ? ", " + dupes + " duplicate(s)" : "") + ".",
+    "Add at least 3 markdown links as `- [Name](https://…): what is there`. Descriptions tell a reader (and a machine) why to follow each link."));
+
+  checks.push(check("support", "Support links", 15,
+    (supportSection && supportLink) ? 15 : ((supportSection || supportLink || supportHits.length) ? 8 : 0),
+    supportSection ? "Support section found" + (supportLink ? " with a support link." : ", but no recognisable support link.")
+      : (supportLink ? "Support link found, but no ## Support section." : "No support section or support link found."),
+    "Add a `## Support` section with a direct link (donate / sponsor / GoFundMe / Patreon / Ko-fi). If people cannot find how to help, they cannot help."));
+
+  checks.push(check("licence", "Licence line", 15,
+    licence ? 15 : 0,
+    licence ? licence : "No licence named in the file.",
+    "State the licence plainly, e.g. `Licence: CC BY-NC-ND 4.0`. Do not make readers or machines guess what they may do with the work."));
+
+  checks.push(check("gofundme", "GoFundMe presence", 15,
+    gofundme ? 15 : (gofundmeMention ? 6 : 0),
+    gofundme ? "Direct GoFundMe link found." : (gofundmeMention ? "GoFundMe mentioned, but no direct gofund.me link." : "No GoFundMe link found."),
+    "If you run a GoFundMe, paste the direct link (https://gofund.me/…) under `## Support`. A mention without the link does not get clicked. If you do not run one, ignore this check."));
+
+  var score = checks.reduce(function (a, c) { return a + c.points; }, 0);
+  var fixes = checks.filter(function (c) { return c.fix; }).map(function (c) { return c.fix; });
+  if (dupes > 0) fixes.push("Remove " + dupes + " duplicate link(s) — repeats look like padding.");
+  if (links.length > 0 && httpsCount < links.length) fixes.push("Use https:// for every link where the site supports it.");
+  if (!trimmed) fixes = ["Paste your llms.txt first — the box is empty."];
+
+  var verdict = !trimmed ? "Nothing to check yet — paste your llms.txt above."
+    : score >= 90 ? "Complete. Title, summary, sections, support, licence and funding link are all in place."
+    : score >= 70 ? "Mostly there. Close the gaps below and the file is solid."
+    : score >= 45 ? "Half-built. The skeleton exists, but key pieces a reader needs are missing."
+    : "Bare bones. Work through the fix list top to bottom — each item is a few minutes.";
+
+  return {
+    score: score, verdict: verdict, checks: checks, fixes: fixes,
+    title: title, summary: summary, sections: sections,
+    linkCount: links.length, describedCount: described,
+    licence: licence, gofundme: gofundme,
+    lineCount: trimmed ? lines.length : 0, charCount: text.length
+  };
+}
+
+function buildReportMd(result, dateStr) {
+  var out = [];
+  out.push("# llms.txt Gap Report");
+  out.push("");
+  out.push("- Date: " + (dateStr || ""));
+  out.push("- Score: **" + result.score + " / 100**");
+  out.push("- Verdict: " + result.verdict);
+  out.push("- Title found: " + (result.title || "(none)"));
+  out.push("- Sections: " + (result.sections.length ? result.sections.join(", ") : "(none)"));
+  out.push("- Links: " + result.linkCount + " (" + result.describedCount + " described)");
+  out.push("- Licence: " + (result.licence || "(none named)"));
+  out.push("- GoFundMe link: " + (result.gofundme ? "present" : "not found"));
+  out.push("");
+  out.push("## Checks");
+  out.push("");
+  out.push("| Check | Result | Points | Found |");
+  out.push("|---|---|---|---|");
+  result.checks.forEach(function (c) {
+    out.push("| " + c.label + " | " + c.status + " | " + c.points + "/" + c.max + " | " + String(c.found).replace(/\|/g, "\\|") + " |");
+  });
+  out.push("");
+  out.push("## Fix list");
+  out.push("");
+  if (result.fixes.length) result.fixes.forEach(function (f, i) { out.push((i + 1) + ". " + f); });
+  else out.push("No fixes needed on these checks.");
+  out.push("");
+  out.push("---");
+  out.push("Generated offline by the free llms.txt Gap Checker (Jack Stone, CC BY-NC-ND 4.0).");
+  out.push("This report only reads the pasted text. It does not fetch any website, verify links are live, or promise AI citation.");
+  out.push("Support the work: https://gofund.me/53cd59720");
+  out.push("llms.txt Setup $49/$99/$149 (no citation guarantee): https://github.com/Eldridge-Frost/EldridgeFrost-shop/blob/main/LLMS-TXT-SETUP.md");
+  out.push("Agent-Memory Audit $49/$149 + consulting with Jack Stone (David brings questions, never invents answers): https://github.com/Eldridge-Frost/EldridgeFrost-shop/blob/main/AGENT-MEMORY-AUDIT.md");
+  out.push("");
+  return out.join("\n");
+}
+/*CORE_END*/
+
+var SAMPLE_GOOD = [
+  "# Reveries",
+  "",
+  "> Free local-first AI companion with long-term memory you own: sparks, thoughts, stars, pins and Lucy's tape, in plain text on your device.",
+  "",
+  "## Download",
+  "",
+  "- [Reveries on GitHub](https://github.com/Eldridge-Frost/reveries): free download and source",
+  "- [Reveries on itch.io](https://itch.io): pay-what-you-want edition",
+  "",
+  "## Docs",
+  "",
+  "- [Memory design](https://github.com/Eldridge-Frost/reveries#readme): how stars, pins and the temporal bridge work",
+  "",
+  "## Support",
+  "",
+  "- [GoFundMe](https://gofund.me/53cd59720): fund free local-first AI companions",
+  "",
+  "Licence: CC BY-NC-ND 4.0",
+  ""
+].join("\n");
+
+var SAMPLE_WEAK = [
+  "# My App",
+  "",
+  "Check out my app it is great.",
+  "",
+  "- [Home](http://example.com)",
+  ""
+].join("\n");
+
+var lastResult = null;
+var input = document.getElementById("input");
+
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+
+function run() {
+  lastResult = analyzeLlmsTxt(input.value);
+  var r = lastResult;
+  document.getElementById("results").classList.remove("hidden");
+  document.getElementById("scoreNum").textContent = r.score;
+  document.getElementById("barFill").style.width = r.score + "%";
+  document.getElementById("barWrap").setAttribute("aria-valuenow", r.score);
+  document.getElementById("verdict").textContent = r.verdict;
+  document.getElementById("stats").textContent = r.lineCount + " line(s), " + r.charCount + " character(s), " + r.linkCount + " link(s) found. Checked locally — nothing was uploaded or fetched.";
+  document.getElementById("checksBody").innerHTML = r.checks.map(function (c) {
+    return "<tr><td>" + esc(c.label) + "</td><td class=\"" + c.status + "\">" + c.status + "</td><td>" + c.points + "/" + c.max + "</td><td>" + esc(c.found) + "</td></tr>";
+  }).join("");
+  document.getElementById("fixList").innerHTML = r.fixes.length
+    ? r.fixes.map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("")
+    : "<li>No fixes needed on these checks. Keep the file current as pages change.</li>";
+  document.getElementById("copyMsg").textContent = "";
+}
+
+document.getElementById("checkBtn").addEventListener("click", run);
+document.getElementById("sampleGood").addEventListener("click", function(){ input.value = SAMPLE_GOOD; run(); });
+document.getElementById("sampleWeak").addEventListener("click", function(){ input.value = SAMPLE_WEAK; run(); });
+document.getElementById("clearBtn").addEventListener("click", function(){
+  input.value = ""; lastResult = null;
+  document.getElementById("results").classList.add("hidden");
+  document.getElementById("stats").textContent = "";
+  input.focus();
+});
+input.addEventListener("input", function(){ if (input.value.trim()) run(); });
+
+document.getElementById("exportBtn").addEventListener("click", function(){
+  if (!lastResult) run();
+  var md = buildReportMd(lastResult, new Date().toISOString().slice(0,10));
+  var blob = new Blob([md], {type:"text/markdown"});
+  var a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "llms-gap-report.md";
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(function(){ URL.revokeObjectURL(a.href); }, 1000);
+});
+document.getElementById("copyBtn").addEventListener("click", function(){
+  if (!lastResult) run();
+  var md = buildReportMd(lastResult, new Date().toISOString().slice(0,10));
+  function done(ok){ document.getElementById("copyMsg").textContent = ok ? "Report copied." : "Copy blocked by the browser — use Export instead."; }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(md).then(function(){done(true);}, function(){done(false);});
+  } else done(false);
+});
+</script>
+</body>
+</html>
