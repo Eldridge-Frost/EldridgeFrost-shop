@@ -118,7 +118,7 @@ A male AI friend for deep talk, same memory machinery — **time to first memory
 Offline neural text-to-speech as your Android system voice — this voice, on-device, no account, clipboard/text input. GPL-3.0 code, NeuTTS Open License models.
 - itch ($5 minimum PWYW): https://eldridgefrost.itch.io/neutts-engine
 
-Reveries / WiseGuy / NeuTTS are **free** — the itch price is a supporter price, nobody is locked out of the GitHub builds. Licence for the companions: **CC BY-NC-ND** (free to share, non-commercial, no derivatives of the container; your own memories/data are yours). Help finish them so they stay free: https://gofund.me/53cd59720
+Reveries / WiseGuy / NeuTTS are **free** — the itch price is a supporter price, nobody is locked out of the GitHub builds. Licence, split plainly: Reveries/WiseGuy **CC BY-NC-ND** source-available, not open source (free to share, non-commercial, no derivatives of the container; your own memories/data are yours). NeuTTS is separate: **GPL-3.0 code, NeuTTS Open License models** — not CC BY-NC-ND. Help finish them so they stay free: https://gofund.me/53cd59720
 
 ---
 
