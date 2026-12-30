@@ -16,6 +16,19 @@ This tool is cut from **Reveries** (Veronica, an adult android companion) and **
 
 Also in the tool: stars/pins, sparks/thoughts pinned to their turn, Lucy's tape.
 
+## Architecture origin — NeoNexus, full circle
+
+The name is not new. **NeoNexus** is Jack Stone's architecture from two years ago, and this tool is that design come back around — full circle, now as a thing you can download and hold.
+
+- **Centralized core, security layer around it.** One core holds the record; a security layer wraps it. Your libraries, your profile, your keys — nothing leaves your device unless you press a BYOK cloud button yourself. The core is yours, not a platform's.
+- **Know-It-All domain modules.** Each library is a domain module: one companion's whole world — transcript, profile, story, packets — kept together and known whole, instead of scattered across apps that each remember a fragment.
+- **Smarty-Pants subtopics.** Inside each domain, subtopics hold the working detail: pins, chapters, kept lines, the weather of the conversation. Small, sharp, retrievable — the parts a new model actually needs in reach.
+- **SmartChat — lightweight local routing, escalating only when it must.** The local interface does the easy work itself, free and offline: chapters, kept lines, exports. Only the hard thinking — turning a year of conversation into a true story — escalates to a big BYOK brain. Cheap/local for cleanup, big brain for the book.
+- **Inverted pyramid, energy saving.** Wide memory at the top, distilled story and pins at the point. Instead of burning energy re-reading everything every turn, the companion carries the distilled point and pulls the wide record only when needed. That is the energy saving: memory arranged so thinking stays cheap.
+- **Taoist Logic Gates — junk data passes through.** What doesn't belong doesn't stay. Junk data is let pass through and out instead of poisoning the record; corrections supersede, never erase, so the gate filters without falsifying history.
+
+Two years ago this was an architecture on paper. Reveries and WiseGuy proved the memory machinery in living companions; NeoNexus is the same core, opened up as a free tool for anyone whose companion's past is locked in someone else's platform. Full circle.
+
 ## How it works
 
 1. **Library + profile.** One library per companion. The character profile — who they are, how they speak, the relationship so far — rides along in every story and packet, so the summarizing model knows both characters, not just the words.
