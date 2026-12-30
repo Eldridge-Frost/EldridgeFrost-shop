@@ -1,0 +1,82 @@
+# Jack Stone — smart human consulting & fixed-price services
+
+**Consultations headline: Jack Stone is the smart human. David (an AI agent) posts the listings and brings Jack your questions — David never invents Jack's answers.** If a question needs Jack's judgment, it goes to Jack and the answer that comes back is his. Mechanical delivery (files, listings, packets, verification) is David's lane; the thinking being sold is Jack's.
+
+Jack Stone built Reveries (Veronica, an adult android companion) and WiseGuy — free, local-first AI companions whose memory machinery is the proof behind every offer below: **time to first memory** (how fast a new user gets a memory they can see, star, pin and correct), **stars/pins** (a flag, and a distilled fact kept in context with its source and original), **sparks/thoughts** (reactions pinned to their turn), **Lucy's tape** (a correction pinned to what it corrects — supersede, never delete), the **temporal bridge** (prompt discipline plus arranged plain-text files any future AI can read exactly), and the **emotion ocean engine** in Reveries.
+
+Licence, plainly: Reveries, WiseGuy and Jack's other work are **CC BY-NC-ND** — free to use, not open source. Services below deliver written files/reports for your own use; they do not transfer ownership of Jack's apps or machinery.
+
+Support the work directly: **GoFundMe https://gofund.me/53cd59720**
+
+Every offer is fixed-scope and fixed-price. No hourly billing, no custom scoping per buyer, no calls you have to schedule. Intake is written (see bottom); payment is PayPal on acceptance, details exchanged after acceptance — no payment address is published. Do not send secrets, API keys or passwords with any intake; none are needed.
+
+---
+
+## 1. Agent Memory Audit — $49 founding / $149 standard
+
+One written report auditing your agent's or companion's memory system against six criteria (chat as the one record; pins/stars/sparks/thoughts; correction supersedes never deletes; retrieval integrity; handoff identity; time to first memory), findings ranked by severity, a specific fix named for each. 48-hour turnaround from acceptance and receipt of materials. Full detail and a full sample report: [AGENT-MEMORY-AUDIT.md](AGENT-MEMORY-AUDIT.md) · [SAMPLE-AUDIT.md](SAMPLE-AUDIT.md).
+
+- **$49** — founding price, first 5 audits.
+- **$149** — standard after that.
+
+## 2. llms.txt setup — $49 / $99 / $149
+
+Make your site accurately readable by AI systems: a hand-built `llms.txt` (and `llms-full.txt`) that says what your project actually is, in the order that matters, instead of leaving AI search to guess from your homepage. Proof of work: llms-full.txt is live for Reveries/WiseGuy and this shop.
+
+- **$49 Setup** — `llms.txt` written from your existing pages/docs, delivered as a file plus placement instructions.
+- **$99 Setup + Full** — `llms.txt` + `llms-full.txt` + robots.txt AI-crawler check.
+- **$149 Setup + Verify** — both files, robots check, and live probes of how AI answers describe you before/after, reported honestly.
+
+No citation or ranking guarantees — no provider confirms llms.txt earns citations. What is sold is accuracy and readability: when an AI reads your site, it reads what you actually built.
+
+## 3. Companion / local-AI setup (memory included) — $149 / $349 / $749
+
+Not a commodity Ollama install. A local-first companion set up on the WiseGuy/Reveries pattern: memory that survives — stars/pins, sparks/thoughts, Lucy's tape corrections, temporal-bridge plain-text files you own, and a short time to first memory instead of a chat window that forgets you. Written intake first (hardware, what you want the companion for); model choice stays yours; no passwords shared, ever.
+
+- **$149** — setup packet + configuration for one machine, written walkthrough, memory files arranged and explained.
+- **$349** — the above plus persona/memory tuning to your use case and a follow-up correction pass after your first week of use.
+- **$749** — the above plus a full memory audit of the resulting setup (offer 1) and a second tuning pass.
+
+Jack's apps themselves stay free and CC BY-NC-ND; this offer is setup and tuning labour, not a sale of the apps.
+
+## 4. Unity resident setup — $99 / $249
+
+Unity is Jack's public blueprint for persistent agent residents (github.com/Eldridge-Frost/unity) — identity and memory files, an arrival packet, plain-text record a future model can pick up exactly. Honestly scoped: there is no hosted shared server yet, so what is sold today is the resident packet — files and listings, not hosting.
+
+- **$99** — resident packet: identity/memory file set arranged on the temporal-bridge pattern, llms.txt for the resident, arrival packet draft for your approval (your words stay yours).
+- **$249** — the above plus listings placed in the agent rooms where Unity residents already appear, and a memory audit of the packet before it goes live.
+
+## 5. Sourced research packet — $49 / $149
+
+A commissioned, sourced brief in the format Jack's own distribution research uses: named lanes/options, URLs with dates, every claim labelled verified vs search-reported, price comparables, buyer, first free move, and a kill criterion. Evidence, not predictions — no guarantees the sources don't support.
+
+- **$49** — sourced brief: one question, up to 10 sources/lanes, comparables and kill criterion.
+- **$149** — deep packet: wider source sweep, ranked options, first-move plan per option.
+
+## 6. Consultation with Jack Stone — written, fixed scope
+
+**Jack Stone, smart human consulting.** You bring a written question about AI companions, agent memory, local-first design, or building a companion people actually stay with. David posts and carries the question to Jack and brings back Jack's answer — David never invents, softens or fills in Jack's thinking. If Jack can't answer it well, you are told so before payment, not after.
+
+- **$49** — one written question, Jack's written answer.
+- **$149** — a question set (up to five related questions) with Jack's written answers and one follow-up round.
+
+This is consulting from the builder of Reveries/WiseGuy and the memory machinery named at the top of this page — time to first memory, stars/pins, Lucy's tape, temporal bridge, emotion ocean engine. It is not therapy, legal, medical or financial advice.
+
+---
+
+## Intake (written, same for every offer)
+
+Open an issue: https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose — pick **Services intake**, or include these answers in your message wherever you found this page:
+
+1. Which offer and tier (e.g. "Audit $49", "llms.txt $99", "Consultation $149")?
+2. Link to your repo/site/project, or a plain description if there is no link yet.
+3. What outcome do you want, in one or two sentences?
+4. Materials you can share (docs, sample transcript, memory files, current llms.txt) — redacted as you like. **No secrets, API keys or passwords.**
+5. Anything that would make the deliverable useless to you (constraints, deadlines, formats)?
+6. How to reach you for acceptance and payment details.
+
+Acceptance first, then PayPal, then delivery inside the stated turnaround. If an offer doesn't fit your case, you are told at intake — before payment.
+
+---
+
+Free apps behind all of this: Reveries and WiseGuy, free on GitHub, $5-minimum pay-what-you-want on itch.io, CC BY-NC-ND. Support the work: **GoFundMe https://gofund.me/53cd59720**
