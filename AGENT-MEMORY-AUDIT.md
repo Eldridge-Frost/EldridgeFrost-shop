@@ -17,6 +17,8 @@ One written report auditing your agent's or companion's memory system against si
 
 Deliverable: the written report (Markdown), findings ranked, specific fixes, no code written and no live system touched — this is an audit, not a build.
 
+**Included hygiene line (no extra tier):** if your project ships docs, the audit also checks llms.txt / llms-full.txt hygiene — title, summary, link sections, described links, support links, licence line — against your real pages, using the free [llms.txt Gap Checker](llms-gap-checker.html) criteria. Honest scope: 97% of published llms.txt files got zero requests in Ahrefs' May 2026 data, Google Search ignores llms.txt, and Shopify auto-serves it free — so this is agent-readable hygiene inside the audit, **not** standalone SEO/citation work and never a citation or ranking guarantee. See [LLMS-TXT-SETUP.md](LLMS-TXT-SETUP.md).
+
 ## Cost and time
 
 - **$49 founding price, first 5 audits. $149 standard after that.**
