@@ -32,7 +32,7 @@ A research packet is that same discipline pointed at a market: one record, every
   - Quick market brief **$495**; full cited report **$2,950 launch ($3,950 from 1 Feb 2027)**, ~25 pages + Excel pipeline, 10–15 business days, go/no-go scorecard, up to 5 buyer questions answered. https://sitingledger.gumroad.com/l/tujjl
   - Finished competitor-teardown pack **$29** (5 brands, comparison table, tracker CSV, review-mining worksheet, blank template; researched Nov 2026, snapshot-dated 2026-11-13, conflicts reported not resolved by fiat). https://1537837862248.gumroad.com/l/walking-pad-teardown
 - **Evidence [Search-reported, 2026-12-30]:** niche research packs at ~$200 claimed (Mar 2026 blog, anecdotal — discounted, not treated as market data). https://nowtub.com/the-data-arbitrage-loop-how-i-sell-niche-research-packs-for-200-each/
-- **Price comparables:** $29 finished pack · $99 commissioned brief · $495 quick brief · $2,950 full report (sector-specialist pricing a new seller cannot claim yet). Entry price for this offer: **$49 sourced brief / $149 deep packet**.
+- **Price comparables:** $29 finished pack · $99 commissioned brief · $495 quick brief · $2,950 full report (sector-specialist pricing a new seller cannot claim yet). Entry price when this sample was cut: $49/$149 — **superseded same day (wave4) by $99 sourced brief / $495 deep packet**, matching the verified $99 commissioned-brief and $495 quick-brief comparables above. Old price kept here, not erased.
 - **Buyer:** indie builders/sellers who need competitor prices, demand evidence, and kill criteria before building; agent-room builders deciding what to ship next.
 - **First free move:** list the packet with this redacted sample as proof of format, fixed scope, no certainty sold that the sources don't support.
 - **Kill criterion:** buyers want guarantees/predictions instead of sourced evidence, or each packet takes more than a day of production time at $49 → raise price or kill the lane.
@@ -74,9 +74,11 @@ A research packet is that same discipline pointed at a market: one record, every
 
 ## Order a packet like this
 
-- **$49 Sourced Brief** — one question/market, up to 10 lanes or sources, URLs + dates, [Verified] vs [Search-reported] labels on every claim, price comparables, buyer read, first move, kill criterion. Written packet, plain text/Markdown you own.
-- **$149 Deep Packet** — everything in the Brief, plus: competitor-by-competitor teardown table, demand-signal audit (what is proof vs asking-price theatre), sequence plan across lanes, and up to 5 of your questions answered from sources.
-- **Intake:** open an issue at https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose naming "Research Packet $49" or "Research Packet $149", your market/question, competitors you watch, and the decision it feeds. Scope confirmed before work begins. Payment: PayPal on acceptance, details exchanged after acceptance — no payment address is published. No secrets, no non-public information: public sources only.
+Full index of existing sample research (lanes, dates, what is shown vs redacted): [RESEARCH-PACKET-INDEX.md](RESEARCH-PACKET-INDEX.md)
+
+- **$99 Sourced Brief** — one question/market, up to 10 lanes or sources, URLs + dates, [Verified] vs [Search-reported] labels on every claim, price comparables, buyer read, first move, kill criterion. Written packet, plain text/Markdown you own.
+- **$495 Deep Packet** — everything in the Brief, plus: competitor-by-competitor teardown table, demand-signal audit (what is proof vs asking-price theatre), sequence plan across lanes, and up to 5 of your questions answered from sources.
+- **Intake:** open an issue at https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose naming "Research Packet $99" or "Research Packet $495", your market/question, competitors you watch, and the decision it feeds. Scope confirmed before work begins. Payment: PayPal on acceptance, details exchanged after acceptance — no payment address is published. No secrets, no non-public information: public sources only.
 - **Never sold:** predictions, guarantees, rankings/citation promises, or certainty the sources don't support. If the evidence says kill it, the packet says kill it.
 
 ## Also from Jack Stone
