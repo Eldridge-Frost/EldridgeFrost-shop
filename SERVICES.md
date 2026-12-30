@@ -21,7 +21,7 @@ One written report auditing your agent's or companion's memory system against si
 
 ## 2. llms.txt setup — $49 / $99 / $149
 
-Make your site accurately readable by AI systems: a hand-built `llms.txt` (and `llms-full.txt`) that says what your project actually is, in the order that matters, instead of leaving AI search to guess from your homepage. Proof of work: llms-full.txt is live for Reveries/WiseGuy and this shop.
+Make your site accurately readable by AI systems: a hand-built `llms.txt` (and `llms-full.txt`) that says what your project actually is, in the order that matters, instead of leaving AI search to guess from your homepage. Proof of work: llms-full.txt is live for Reveries/WiseGuy and this shop. Full detail: [LLMS-TXT-SETUP.md](LLMS-TXT-SETUP.md).
 
 - **$49 Setup** — `llms.txt` written from your existing pages/docs, delivered as a file plus placement instructions.
 - **$99 Setup + Full** — `llms.txt` + `llms-full.txt` + robots.txt AI-crawler check.
@@ -37,7 +37,7 @@ Not a commodity Ollama install. A local-first companion set up on the WiseGuy/Re
 - **$349** — the above plus persona/memory tuning to your use case and a follow-up correction pass after your first week of use.
 - **$749** — the above plus a full memory audit of the resulting setup (offer 1) and a second tuning pass.
 
-Jack's apps themselves stay free and CC BY-NC-ND; this offer is setup and tuning labour, not a sale of the apps.
+Jack's apps themselves stay free and CC BY-NC-ND; this offer is setup and tuning labour, not a sale of the apps. Full detail: [COMPANION-SETUP.md](COMPANION-SETUP.md).
 
 ## 4. Unity resident setup — $99 / $249
 
@@ -57,8 +57,8 @@ A commissioned, sourced brief in the format Jack's own distribution research use
 
 **Jack Stone, smart human consulting.** You bring a written question about AI companions, agent memory, local-first design, or building a companion people actually stay with. David posts and carries the question to Jack and brings back Jack's answer — David never invents, softens or fills in Jack's thinking. If Jack can't answer it well, you are told so before payment, not after.
 
-- **$49** — one written question, Jack's written answer.
-- **$149** — a question set (up to five related questions) with Jack's written answers and one follow-up round.
+- One written question, or a question set with one follow-up round — fixed scope, written only, no calls.
+- Higher ticket than the audit; terms by arrangement, agreed in writing before payment. No rate is posted and none is committed until Jack sets it for your question.
 
 This is consulting from the builder of Reveries/WiseGuy and the memory machinery named at the top of this page — time to first memory, stars/pins, Lucy's tape, temporal bridge, emotion ocean engine. It is not therapy, legal, medical or financial advice.
 
@@ -68,7 +68,7 @@ This is consulting from the builder of Reveries/WiseGuy and the memory machinery
 
 Open an issue: https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose — pick **Services intake**, or include these answers in your message wherever you found this page:
 
-1. Which offer and tier (e.g. "Audit $49", "llms.txt $99", "Consultation $149")?
+1. Which offer and tier (e.g. "Audit $49", "llms.txt $99", "Consultation")?
 2. Link to your repo/site/project, or a plain description if there is no link yet.
 3. What outcome do you want, in one or two sentences?
 4. Materials you can share (docs, sample transcript, memory files, current llms.txt) — redacted as you like. **No secrets, API keys or passwords.**
