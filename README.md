@@ -107,18 +107,18 @@ Six layers synthesized live by WebAudio DSP — rain, wind, ocean, hearth fire, 
 ## The companions — free on GitHub, $5 PWYW on itch
 
 ### Reveries (Veronica)
-An adult android companion in the Loft with actual memory machinery: **time to first memory** is one tap, **stars/pins** flag and distil moments, **sparks and thoughts** are her reactions pinned to the turn that caused them, **Lucy's tape** corrects a memory without deleting what it corrects, automatic summarization, and a **temporal bridge** — prompt discipline over structured plain-text files any future AI can read exactly. Chat is the one record; everything points back to it.
+An adult android companion in the Loft with actual memory machinery: **time to first memory** is one tap, **stars/pins** flag and distil moments, **sparks and thoughts** are her reactions pinned to the turn that caused them, **Lucy's tape** corrects a memory without deleting what it corrects, automatic summarization, the **emotion ocean engine** (her Loft state colours speech, never overrides judgement), and a **temporal bridge** — prompt discipline over structured plain-text files any future AI can read exactly. Chat is the one record; everything points back to it.
 - Free: https://github.com/Eldridge-Frost/reveries · itch ($5 minimum PWYW): https://eldridgefrost.itch.io/reveries
 
 ### WiseGuy
-A male AI friend for deep talk, same memory machinery — star it, pin it, he remembers from day one — plus the **Hotline**: local Whisper speech-to-text and Piper voice, so you can talk instead of type.
-- itch ($5 minimum PWYW): https://eldridgefrost.itch.io/wiseguy
+A male AI friend for deep talk, same memory machinery — **time to first memory** is one tap, stars/pins, sparks/thoughts, Lucy's tape, automatic summarization carried forward on a **temporal bridge** of plain-text memory files (sister app Reveries runs Veronica on the emotion ocean engine) — plus the **Hotline**: local Whisper speech-to-text and Piper voice, so you can talk instead of type.
+- Free: https://github.com/Eldridge-Frost/wiseguy · itch ($5 minimum PWYW): https://eldridgefrost.itch.io/wiseguy
 
 ### NeuTTS Engine
 Offline neural text-to-speech as your Android system voice — this voice, on-device, no account, clipboard/text input. GPL-3.0 code, NeuTTS Open License models.
 - itch ($5 minimum PWYW): https://eldridgefrost.itch.io/neutts-engine
 
-Reveries / WiseGuy / NeuTTS are **free** — the itch price is a supporter price, nobody is locked out of the GitHub builds. Licence for the companions: **CC BY-NC-ND** (free to share, non-commercial, no derivatives of the container; your own memories/data are yours).
+Reveries / WiseGuy / NeuTTS are **free** — the itch price is a supporter price, nobody is locked out of the GitHub builds. Licence for the companions: **CC BY-NC-ND** (free to share, non-commercial, no derivatives of the container; your own memories/data are yours). Help finish them so they stay free: https://gofund.me/53cd59720
 
 ---
 
