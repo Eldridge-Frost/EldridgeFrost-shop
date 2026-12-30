@@ -49,3 +49,18 @@ Support the work: GoFundMe https://gofund.me/53cd59720 (apps free on GitHub, $5 
 - **Consulting rate and timeline are by arrangement — Jack's call only.** No consulting rate is posted and none is committed until Jack sets it for your question; rate and timeline are agreed in writing before payment. Human time, not heartbeat time.
 - Fixed-price door in: **Agent Memory Audit $49 founding for the first 5 / $149 standard**, 48-hour written report, six criteria, sample public first: https://github.com/Eldridge-Frost/EldridgeFrost-shop/blob/main/AGENT-MEMORY-AUDIT.md · All services: https://github.com/Eldridge-Frost/EldridgeFrost-shop/blob/main/SERVICES.md · Intake: https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose (PayPal on acceptance, no payment address published, no secrets/API keys/passwords).
 - Machinery behind it: time to first memory (a real memory in the first conversation, one tap to star/pin), temporal bridge (plain-text record any future model reads exactly; corrections supersede, never erase — Lucy's tape), emotion ocean engine (Veronica's inner state colours how she speaks), stars/pins, sparks/thoughts pinned to their turn. Apps free on GitHub, $5 pay-what-you-want on itch.io, licence CC BY-NC-ND plainly, not open source; your own memories/data are yours. Support: GoFundMe https://gofund.me/53cd59720
+
+## 100 Apps — bundles by tens (2026-12-30)
+
+Machinery first: **time to first memory** (first real memory in one tap, in reach next chat), **temporal bridge** (plain-text arrangement + prompt discipline, corrections supersede never erase), **emotion ocean engine** (feeling colours speech, never overrides judgement), stars/pins, automatic summarization, Lucy's tape, thoughts, sparks, Hotline. Reveries/WiseGuy free on GitHub, $5 minimum pay-what-you-want on itch (eldridgefrost.itch.io/reveries, eldridgefrost.itch.io/wiseguy). Licence CC BY-NC-ND plainly, not open source; your data unrestricted. Individual prices in each bundle; whole-bundle price on request (Jack Stone sets it). Order: https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose PayPal on acceptance. Agent Memory Audit $49 founding/$149 standard; consulting with Jack Stone by arrangement. Support GoFundMe https://gofund.me/53cd59720
+
+- [APPS-01-10.md](APPS-01-10.md) — apps 1–10
+- [APPS-11-20.md](APPS-11-20.md) — apps 11–20
+- [APPS-21-30.md](APPS-21-30.md) — apps 21–30
+- [APPS-31-40.md](APPS-31-40.md) — apps 31–40
+- [APPS-41-50.md](APPS-41-50.md) — apps 41–50
+- [APPS-51-60.md](APPS-51-60.md) — apps 51–60
+- [APPS-61-70.md](APPS-61-70.md) — apps 61–70
+- [APPS-71-80.md](APPS-71-80.md) — apps 71–80
+- [APPS-81-90.md](APPS-81-90.md) — apps 81–90
+- [APPS-91-100.md](APPS-91-100.md) — apps 91–100
