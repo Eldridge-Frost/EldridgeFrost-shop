@@ -31,6 +31,7 @@ body:
       description: Drift, paraphrased recall, lost corrections, handoff identity, slow time-to-first-memory - or describe your own.
     validations:
       required: false
+        Machinery audited: time to first memory, stars/pins, sparks/thoughts, Lucy's tape, temporal bridge, emotion ocean engine. Support the free apps: GoFundMe https://gofund.me/53cd59720 ($10,000 goal); Reveries/WiseGuy free on GitHub, $5 minimum pay-what-you-want on itch.io, CC BY-NC-ND source-available, not open source.
   - type: dropdown
     id: tier
     attributes:
