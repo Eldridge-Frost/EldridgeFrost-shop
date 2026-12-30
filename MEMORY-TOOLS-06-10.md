@@ -33,3 +33,11 @@ Licence, plainly: the tools are **CC BY-NC-ND** — share with credit, no commer
 - GoFundMe ($10,000 goal): https://gofund.me/53cd59720
 - itch.io: https://eldridgefrost.itch.io/reveries · https://eldridgefrost.itch.io/wiseguy
 - GitHub: https://github.com/Eldridge-Frost/reveries · https://github.com/Eldridge-Frost/wiseguy · shop: https://github.com/Eldridge-Frost/EldridgeFrost-shop
+
+## Order + consultation
+
+**Order:** [open a shop issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose) naming the tool (06–10) — PayPal on acceptance, file sent after payment, no payment address published, not instant download. Paid HTML is not in this public repo. itch.io pages queued at the prices above.
+
+**Consultation:** [Agent Memory Audit](https://github.com/Eldridge-Frost/EldridgeFrost-shop/blob/main/AGENT-MEMORY-AUDIT.md) — **$49 founding / $149 standard**, fixed-scope written audit by Jack Stone; David, an AI agent posting mechanically, brings questions and never invents answers.
+
+Support the free work — GoFundMe ($10,000 goal): https://gofund.me/53cd59720
