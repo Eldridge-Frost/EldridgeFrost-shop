@@ -102,7 +102,8 @@ pins, story, and the full record underneath — cream on top, receipts below.</p
 <button class="ghost" data-conv="md">Transcript (.md)</button>
 <button class="ghost" data-conv="json">Turns (.json)</button>
 <button class="ghost" data-conv="prompt">New-model wake-up prompt (.txt)</button>
-</div><p id="convMsg" class="small"></p></div>
+<button class="teal" data-conv="reveries">Reveries import file (.json) — pins/stars preloaded</button>
+</div><p class="small"><b>Reveries import:</b> converts this transcript into a Reveries backup-format file with chat, archived sessions, pins, stars, thoughts, sparks, diary, books, notebook and Lucy's tape preloaded. In Reveries use Settings → Import backup. <b>Back up your current Reveries first</b> — Reveries import replaces its whole state.</p><p id="convMsg" class="small"></p></div>
 
 <div class="card"><h2>4 · BYOK — bring your own key</h2>
 <p class="small">We hate costing people money. The tool is free; the key is yours; cheap/local for cleanup,
@@ -254,6 +255,87 @@ function bookHtml(title,md){
    "</title><style>body{font:18px/1.7 Georgia,serif;max-width:680px;margin:40px auto;padding:0 20px}blockquote{border-left:3px solid #ffb454;padding-left:14px;color:#333}</style></head><body>"+
    body+"<hr><p>Made with NeoNexus — full circle — free, CC BY-NC-ND. Support: https://gofund.me/53cd59720</p></body></html>";
 }
+
+function reveriesPacket(lib,turns,story,nowTs){
+  const now=nowTs||Date.now();
+  const name=lib.name||"Companion", user=lib.user||"You";
+  const day=ts=>new Date(ts).toLocaleDateString('en-US');
+  const cut=(t,n)=>String(t||"").slice(0,n);
+  // timestamps: keep real ones, else spread synthetic minutes ending now
+  const msgs=turns.map((t,i)=>({role:t.role==="user"?"user":"ai",
+    content:String(t.text||""),mode:"companion",
+    ts:t.ts||(now-(turns.length-i)*60000),ghost:false}));
+  // chat = live last 400 (Reveries cap); older -> archived sessions (cap 20)
+  const live=msgs.slice(-400), older=msgs.slice(0,-400);
+  const sessions=[];
+  for(let i=0;i<older.length;i+=400){
+    const chunk=older.slice(i,i+400);
+    const fu=chunk.find(m=>m.role==="user");
+    sessions.push({id:"c"+(chunk[0].ts)+i,title:fu?cut(fu.content,40):"Imported chat",
+      msgs:chunk,summary:cut(chunk.map(m=>(m.role==="user"?user:name)+": "+cut(m.content,120)).join(" | "),900),
+      ts:chunk[chunk.length-1].ts});
+  }
+  // pins: library pins + auto-extracted kept facts (distilled = verbatim, raw kept)
+  const factRe=/\b(remember|my name is|i am|i'm|i live|i love|i hate|i prefer|i always|i never|promise|important|don't forget|do not forget)\b/i;
+  const seen=new Set(); const pins=[];
+  const addPin=(content,raw,role,ts)=>{
+    const c=cut(String(content||"").trim(),500); if(!c) return;
+    const k=c.toLowerCase().slice(0,40); if(seen.has(k)) return; seen.add(k);
+    pins.push({ts:ts||now,role:role||"user",content:c,raw:cut(raw||c,500),enhanced:false,
+      book:/\b(we|us|our|together)\b/i.test(c)?"us":"him"});
+  };
+  (lib.pins||[]).forEach(p=>addPin(p,p,"user",now));
+  msgs.forEach(m=>{ if(factRe.test(m.content)) addPin(m.content,m.content,m.role,m.ts); });
+  const pinsCapped=pins.slice(-200);
+  // stars: pointers to kept moments (ts+role+kind, content fallback for archived)
+  const scored=msgs.map(m=>({m,s:weatherOf(m.content).length*2+(m.content.length>240?2:m.content.length>100?1:0)+(factRe.test(m.content)?2:0)}))
+    .filter(x=>x.s>=3).sort((a,b)=>b.s-a.s).slice(0,50).sort((a,b)=>a.m.ts-b.m.ts);
+  const starred=scored.map(x=>({ts:x.m.ts,role:x.m.role,kind:"chat",content:cut(x.m.content,500)}));
+  // thoughts + sparks (fastThoughts): companion lines, deduped by 40-char key like Reveries
+  const tSeen=new Set(), thoughts=[], sparks=[];
+  msgs.filter(m=>m.role==="ai").forEach(m=>{
+    const t=cut(m.content.trim(),400), k=t.toLowerCase().slice(0,40);
+    if(t.length>60&&!tSeen.has(k)&&thoughts.length<30){tSeen.add(k);
+      thoughts.push({ts:m.ts,text:t,cat:"✨ NeoNexus import",kind:"import"});}
+    if(t.length>=20&&t.length<=160&&sparks.length<50&&!sparks.some(x=>x.text===t))
+      sparks.push({ts:m.ts,text:t});
+  });
+  // mixtape: correction turns pinned to what they correct, superseded never erased
+  const mixtape=[];
+  msgs.forEach((m,i)=>{
+    if(/\b(actually|i meant|correction|not .{0,30}, but)\b/i.test(m.content)&&i>0){
+      const prev=[...msgs.slice(0,i)].reverse().find(x=>x.role===m.role);
+      if(prev&&prev.content!==m.content) mixtape.push({ts:m.ts,kind:"chat",ref:String(prev.ts),
+        old:cut(prev.content,500),corrected:cut(m.content,500),superseded:true});
+    }});
+  const aboutHim=pinsCapped.filter(p=>p.role==="user").slice(-12).map(p=>p.content);
+  const tapeText=cut([
+    "I am "+name+". "+(lib.profile||""),
+    "Relationship: "+(lib.relationship||"Imported via NeoNexus; the record below is our past."),
+    "Pinned, kept every turn: "+(pinsCapped.slice(-12).map(p=>p.content).join(" | ")||"(none yet)"),
+    "Story so far: "+cut(story||"",2500),
+    "Rules: corrections supersede, never erase. Identity lives in this record, not in any one model. Time to first memory is one tap; the temporal bridge is this plain text read exactly; keep the emotion ocean under the words."
+  ].join("\n\n"),6000);
+  const comp={id:"c"+now,name,systemPrompt:cut((lib.profile||"")+"\n"+(lib.relationship||""),4000),
+    color:"#e8b64c",
+    needs:{vitality:80,bond:40,mood:55,boredom:20,love:40,arousal:20,confidence:50,comfort:50},
+    needsAt:now,chat:live,chatSessions:sessions.slice(-20),
+    diary:story?[{ts:now,day:day(now),text:cut(story,4000),topic:"NeoNexus import",title:"Imported story — "+name,keywords:["neonexus","import"]}]:[],
+    thoughts,fastThoughts:sparks,pins:pinsCapped,starred,mixtape:mixtape.slice(-100),
+    notebook:[{ts:now,by:"him",text:cut("Imported "+turns.length+" turns via NeoNexus. Pins, stars, thoughts and tape preloaded; full record in chat + archived sessions.",500)}],
+    bookHer:lib.profile?[{ts:now,day:day(now),text:cut(lib.profile,2000)}]:[],
+    bookHim:aboutHim.length?[{ts:now,day:day(now),text:cut(aboutHim.join("\n"),2000)}]:[],
+    aboutMe:lib.profile||"",aboutHim,
+    lucyTape:{text:tapeText,ts:now,edited:true,sources:[],sinceEdit:"Imported via NeoNexus "+new Date(now).toISOString(),first:true},
+    ttt:{w:0,d:0,l:0},cf:{w:0,d:0,l:0},sessionCount:0,gameLog:[],docs:[],warmth:{},
+    intimacy:[],sessions:[],curSession:null,newsInterests:"",place:null,placeLog:[],
+    research:[],bookPlay:[],gameChat:[],gameBests:{},gameWinStreak:{},gx:{},desireAt:now};
+  return {mode:"companion",companions:[comp],activeCompId:comp.id, /* cfg omitted: Reveries shallow-merge keeps full default cfg */
+    _neonexus:{format:"neonexus/reveries-import@1",exported:new Date(now).toISOString(),
+      turns:turns.length,pins:pinsCapped.length,starred:starred.length,
+      warning:"Reveries import replaces whole state — back up first.",
+      licence:"CC BY-NC-ND",support:"https://gofund.me/53cd59720"}};
+}
 const PROVIDERS={
  glm:{base:"https://open.bigmodel.cn/api/paas/v4",model:"glm-4.6"},
  openrouter:{base:"https://openrouter.ai/api/v1",model:"z-ai/glm-4.6"},
@@ -269,7 +351,7 @@ function storyPrompt(lib,chunkText,part,total){
    " Rules: corrections supersede, never erase; keep the emotion under the words; do not invent events; "+
    "quote the lines that matter. Conversation:\n\n"+chunkText;
 }
-return {parseTranscript,chunkTurns,weatherOf,localStory,memoryPacket,wakePrompt,cleanText,mdText,bookHtml,PROVIDERS,storyPrompt};
+return {parseTranscript,chunkTurns,weatherOf,localStory,memoryPacket,wakePrompt,cleanText,mdText,bookHtml,PROVIDERS,storyPrompt,reveriesPacket};
 })();
 if(typeof module!=="undefined") module.exports=MW;
 </script>
@@ -324,6 +406,8 @@ document.querySelectorAll("[data-conv]").forEach(b=>b.onclick=()=>{
  if(k==="md")dl(n+"-transcript.md",MW.mdText(turns));
  if(k==="json")dl(n+"-turns.json",JSON.stringify(turns,null,2),"application/json");
  if(k==="prompt")dl(n+"-wake-up-prompt.txt",MW.wakePrompt(lib(),story));
+ if(k==="reveries"){if(!story)$("localStory").click();
+  dl(n+"-reveries-import.json",JSON.stringify(MW.reveriesPacket(lib(),turns,story),null,2),"application/json");}
  $("convMsg").textContent="Downloaded. Carry it to any new model or platform — identity lives in the record.";});
 $("exportVault").onclick=()=>dl("neonexus-vault.json",JSON.stringify(vault,null,2),"application/json");
 $("importVault").onchange=e=>{const f=e.target.files[0];if(!f)return;
