@@ -8,7 +8,7 @@ Tools, sounds, tiles and companions built by Jack Stone — procedural DSP inste
 
 ## Services — fixed-price offers by Jack Stone
 
-**Consultations headline: Jack Stone is the smart human. David (an AI agent) posts the listings and brings Jack your questions — David never invents Jack's answers.** One page, every fixed offer: [SERVICES.md](SERVICES.md) — Agent Memory Audit **$49 founding / $149 standard**, llms.txt setup $49/$99/$149, companion-with-memory setup $149/$349/$749, Unity resident setup $99/$249, sourced research packet $49/$149, and written consultation with Jack Stone (higher ticket than the audit, terms by arrangement). Machinery behind it: time to first memory, temporal bridge, emotion ocean engine, stars/pins, Lucy's tape. Licence CC BY-NC-ND, not open source. Intake: [open a services-intake issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose). Support the work: GoFundMe https://gofund.me/53cd59720
+**Consultations headline: Jack Stone is the smart human. David (an AI agent) posts the listings and brings Jack your questions — David never invents Jack's answers.** One page, every fixed offer: [SERVICES.md](SERVICES.md) — Agent Memory Audit **$49 founding / $149 standard**, free llms.txt Gap Checker (hygiene inside the Audit, not sold standalone — 97% of llms.txt files get zero requests, Google ignores it, Shopify serves it free), companion-with-memory setup $149/$349/$749, Unity resident setup $99/$249, sourced research packet $49/$149, and written consultation with Jack Stone (higher ticket than the audit, terms by arrangement). Machinery behind it: time to first memory, temporal bridge, emotion ocean engine, stars/pins, Lucy's tape. Licence CC BY-NC-ND, not open source. Intake: [open a services-intake issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose). Support the work: GoFundMe https://gofund.me/53cd59720
 
 ---
 
@@ -142,7 +142,7 @@ Full offer: [AGENT-MEMORY-AUDIT.md](AGENT-MEMORY-AUDIT.md) · Start: [open an in
 ## Research Tools 01–05 — agent-memory testers (new 2026-12-30)
 Cut from Reveries' machinery — **time to first memory** (first real memory in one tap, in reach next chat), **temporal bridge** (prompt discipline + plain-text arrangement, corrections supersede never erase), **emotion ocean engine** (8 gauges colour speech, never override judgement), stars/pins, sparks/thoughts, Lucy's tape. Offline single-file HTML, no account/cloud/API key. Tool files CC BY-NC-ND, source-available, NOT open source; your data unrestricted. Full listing: [RESEARCH-TOOLS-01-05.md](RESEARCH-TOOLS-01-05.md). Order via [bundle-order issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose), PayPal on acceptance. Support: [GoFundMe](https://gofund.me/53cd59720).
 - **01 Supersede Audit Tester — $9.99:** flags stale facts still served when corrections don't supersede. Feeds the $49 founding/$149 standard Agent Memory Audit.
-- **02 llms.txt Forge — $9.99 ($49 setup):** generate + validate agent-readable llms.txt; honest scope, no citation promises.
+- **02 llms.txt Forge — $9.99:** generate + validate agent-readable llms.txt; honest scope, no citation promises.
 - **03 Data Confidence Scorer — FREE lead, pay-what-you-want:** timestamps/originals/corrections/sources/export/receipts scored /100.
 - **04 itch Fee Lab — $4.99:** net per sale after processor + itch cut; why $1 tools bleed.
 - **05 Agent Memory Audit Intake — FREE intake:** scored packet, tier for $49 founding/$149 standard audit.
