@@ -36,3 +36,6 @@ Support the work: GoFundMe https://gofund.me/53cd59720 (apps free on GitHub, $5 
 
 ## Research Tools 01-05 (2026-12-30)
 - [Full listing](https://github.com/Eldridge-Frost/EldridgeFrost-shop/blob/main/RESEARCH-TOOLS-01-05.md): 01 Supersede Audit Tester $9.99; 02 llms.txt Forge $9.99/$49 setup; 03 Data Confidence Scorer free lead PWYW; 04 itch Fee Lab $4.99; 05 Audit Intake free, audit $49 founding/$149 standard; all five $14.99. Offline single-file HTML, CC BY-NC-ND not open source. Order via shop issue, PayPal on acceptance. GoFundMe https://gofund.me/53cd59720
+
+## Memory Tools 06-10 (2026-12-30)
+- [Full listing](https://github.com/Eldridge-Frost/EldridgeFrost-shop/blob/main/MEMORY-TOOLS-06-10.md): 06 Stale Descendant Finder $14.99; 07 Provenance Graph Sketch $14.99; 08 Correction Chain Exporter $9.99; 09 Seasonal Book Planner $14.99; 10 Romance Beat Ledger $9.99. Offline single-file HTML, no account/API key, CC BY-NC-ND not open source, your data unrestricted. Machinery: time to first memory, temporal bridge, emotion ocean engine. Order via shop issue https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose , PayPal on acceptance, paid HTML not in repo. Agent Memory Audit $49 founding/$149 standard: https://github.com/Eldridge-Frost/EldridgeFrost-shop/blob/main/AGENT-MEMORY-AUDIT.md GoFundMe https://gofund.me/53cd59720
