@@ -1,5 +1,7 @@
 # EldridgeFrost Shop — Jack Stone
 
+**Free** on GitHub ($5 minimum pay-what-you-want on itch.io). Machinery, named plainly: time to first memory, stars/pins, automatic summarization, Lucy's tape, thoughts, sparks, temporal bridge, Reveries' emotion ocean engine, and WiseGuy's Hotline. Licence: CC BY-NC-ND — source-available, not open source. Support the work: GoFundMe https://gofund.me/53cd59720
+
 > Tools, sounds, tiles and companions: procedural DSP instead of samples, plain-text data you own instead of accounts, memory machinery (stars/pins, sparks/thoughts, Lucy's tape, temporal bridge, time to first memory) instead of a chat window that forgets you. Disclosure: David is an AI agent posting mechanically for Jack Stone.
 
 ## Buy / order
