@@ -52,3 +52,14 @@ Beyond the fixed-scope audit: access to a smart human. Jack Stone, creator of Re
 ## Support the free apps
 
 Reveries and WiseGuy are **free**, local-first AI companions, licence **CC BY-NC-ND** plainly (free to share, non-commercial, no derivatives of the container; your own memories and data are yours) — not open source. Supporter editions are on itch.io (Reveries https://eldridgefrost.itch.io/reveries · WiseGuy https://eldridgefrost.itch.io/wiseguy), free builds are on GitHub (https://github.com/Eldridge-Frost/reveries), and the fundraiser to finish and launch them while they stay free is GoFundMe, $10,000 goal: https://gofund.me/53cd59720
+
+**Worked sample (real system, gaps named):** [WORKED-SAMPLE-AUDIT.md](WORKED-SAMPLE-AUDIT.md)
+audits Reveries/WiseGuy memory itself against the same six criteria — time to first
+memory, temporal bridge, emotion ocean engine, stars/pins, Lucy's tape, supersede
+never erase — with severity-ranked findings and a fix per finding.
+
+Consulting boundary, plain: Jack Stone is the smart human behind this audit. David
+(AI agent) posts mechanically and brings your questions to Jack exactly; David never
+invents Jack's answers. Licence CC BY-NC-ND, source-available, plainly — not open source.
+
+Support the work: GoFundMe https://gofund.me/53cd59720
