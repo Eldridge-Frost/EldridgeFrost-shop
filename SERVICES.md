@@ -19,15 +19,11 @@ One written report auditing your agent's or companion's memory system against si
 - **$49** — founding price, first 5 audits.
 - **$149** — standard after that.
 
-## 2. llms.txt setup — $49 / $99 / $149
+## 2. llms.txt Gap Checker — FREE (hygiene inside the Audit, not sold standalone)
 
-Make your site accurately readable by AI systems: a hand-built `llms.txt` (and `llms-full.txt`) that says what your project actually is, in the order that matters, instead of leaving AI search to guess from your homepage. Proof of work: llms-full.txt is live for Reveries/WiseGuy and this shop. Full detail: [LLMS-TXT-SETUP.md](LLMS-TXT-SETUP.md).
+Free lead tool: [llms-gap-checker.html](llms-gap-checker.html) — offline, no account, no upload; paste your `llms.txt`, get a score /100 and a fix list. Full honest note: [LLMS-TXT-SETUP.md](LLMS-TXT-SETUP.md).
 
-- **$49 Setup** — `llms.txt` written from your existing pages/docs, delivered as a file plus placement instructions.
-- **$99 Setup + Full** — `llms.txt` + `llms-full.txt` + robots.txt AI-crawler check.
-- **$149 Setup + Verify** — both files, robots check, and live probes of how AI answers describe you before/after, reported honestly.
-
-No citation or ranking guarantees — no provider confirms llms.txt earns citations. What is sold is accuracy and readability: when an AI reads your site, it reads what you actually built.
+We do **not** sell standalone llms.txt setup / SEO / AI-citation: 97% of published llms.txt files got zero requests in Ahrefs' May 2026 data, Google Search ignores llms.txt, and Shopify auto-serves it free on standard stores. Instead, llms.txt / llms-full.txt hygiene (title, summary, sections, described links, support links, licence line, robots.txt crawler check) is a named checklist line **inside** the Agent Memory Audit above ($49 founding / $149 standard) at no extra tier. No citation, ranking, or traffic guarantee, ever.
 
 ## 3. Companion / local-AI setup (memory included) — $149 / $349 / $749
 
@@ -68,7 +64,7 @@ This is consulting from the builder of Reveries/WiseGuy and the memory machinery
 
 Open an issue: https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose — pick **Services intake**, or include these answers in your message wherever you found this page:
 
-1. Which offer and tier (e.g. "Audit $49", "llms.txt $99", "Consultation")?
+1. Which offer and tier (e.g. "Audit $49", "Audit + llms.txt hygiene", "Consultation")?
 2. Link to your repo/site/project, or a plain description if there is no link yet.
 3. What outcome do you want, in one or two sentences?
 4. Materials you can share (docs, sample transcript, memory files, current llms.txt) — redacted as you like. **No secrets, API keys or passwords.**
