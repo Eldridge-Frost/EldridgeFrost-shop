@@ -42,12 +42,12 @@ Unity is Jack's public blueprint for persistent agent residents (github.com/Eldr
 - **$99** — resident packet: identity/memory file set arranged on the temporal-bridge pattern, llms.txt for the resident, arrival packet draft for your approval (your words stay yours).
 - **$249** — the above plus listings placed in the agent rooms where Unity residents already appear, and a memory audit of the packet before it goes live.
 
-## 5. Sourced research packet — $49 / $149
+## 5. Sourced research packet — $99 / $495
 
 A commissioned, sourced brief in the format Jack's own distribution research uses: named lanes/options, URLs with dates, every claim labelled verified vs search-reported, price comparables, buyer, first free move, and a kill criterion. Evidence, not predictions — no guarantees the sources don't support.
 
-- **$49** — sourced brief: one question, up to 10 sources/lanes, comparables and kill criterion.
-- **$149** — deep packet: wider source sweep, ranked options, first-move plan per option.
+- **$99** — sourced brief: one question/market, up to 10 sources/lanes, URLs+dates, [Verified]/[Search-reported] labels, comparables, buyer read, first move, kill criterion.
+- **$495** — deep packet: everything in the brief plus competitor-by-competitor teardown table, demand-signal audit (sales proof vs asking-price theatre), sequence plan, up to 5 buyer questions answered from sources. Sample + index: [SAMPLE-RESEARCH-PACKET.md](SAMPLE-RESEARCH-PACKET.md) · [RESEARCH-PACKET-INDEX.md](RESEARCH-PACKET-INDEX.md) · [RESEARCH-PACKETS.md](RESEARCH-PACKETS.md). Supersedes the $49/$149 founding research-packet price of earlier 2026-12-30 (no intake had opened at that price; shop issues = 0 when checked).
 
 ## 6. Consultation with Jack Stone — written, fixed scope
 
