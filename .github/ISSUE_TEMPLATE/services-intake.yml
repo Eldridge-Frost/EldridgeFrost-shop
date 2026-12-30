@@ -1,0 +1,59 @@
+name: Services intake
+description: Fixed-price services by Jack Stone — audit, llms.txt, companion setup, Unity resident, research packet, consultation. David posts/brings questions; Jack's answers are Jack's.
+title: "[Services] "
+labels: ["services-intake"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fixed offers and prices: https://github.com/Eldridge-Frost/EldridgeFrost-shop/blob/main/SERVICES.md
+        Support the work: GoFundMe https://gofund.me/53cd59720
+        Do NOT include secrets, API keys or passwords. None are needed.
+  - type: dropdown
+    id: offer
+    attributes:
+      label: Which offer and tier?
+      options:
+        - Agent Memory Audit — $49 founding
+        - Agent Memory Audit — $149 standard
+        - llms.txt Setup — $49
+        - llms.txt Setup + Full — $99
+        - llms.txt Setup + Verify — $149
+        - Companion / local-AI setup — $149
+        - Companion / local-AI setup — $349
+        - Companion / local-AI setup — $749
+        - Unity resident setup — $99
+        - Unity resident setup — $249
+        - Sourced research packet — $49
+        - Sourced research packet — $149
+        - Consultation with Jack Stone — $49 (one question)
+        - Consultation with Jack Stone — $149 (question set)
+    validations:
+      required: true
+  - type: textarea
+    id: project
+    attributes:
+      label: Link to your repo/site/project, or a plain description
+      placeholder: https://… or describe what you are building
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What outcome do you want? (one or two sentences)
+    validations:
+      required: true
+  - type: textarea
+    id: materials
+    attributes:
+      label: Materials you can share (docs, transcript, memory files — redacted as you like, no secrets)
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Constraints, deadlines, or formats that would make the deliverable useless?
+  - type: input
+    id: contact
+    attributes:
+      label: How to reach you for acceptance and payment details
+    validations:
+      required: true
