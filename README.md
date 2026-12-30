@@ -1,5 +1,7 @@
 # EldridgeFrost Shop
 
+**Free** samplers and free Reveries/WiseGuy on GitHub ($5 minimum pay-what-you-want on itch.io) — time to first memory, temporal bridge, emotion ocean engine, stars/pins, summarization, Lucy's tape, thoughts, sparks, Hotline. CC BY-NC-ND, not open source. GoFundMe https://gofund.me/53cd59720 · Consulting / Agent Memory Audit $49 founding / $149 standard.
+
 Tools, sounds, tiles and companions built by Jack Stone — procedural DSP instead of samples, plain-text data you own instead of accounts, memory machinery instead of a chat window that forgets you.
 
 **Buy / support:** some full paid editions are live on itch.io (links below). The bundles marked *assembled — order now* are finished, verified zips that are not on itch yet (itch login is currently blocked on our side): [open a bundle-order issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose) naming the bundle, payment is **PayPal on acceptance** (details exchanged after acceptance, no payment address is published), and the zip is sent after payment. The same bundles go on itch at the same prices when the itch login route clears. **Free samplers/demos download right now** from the [samplers release](https://github.com/Eldridge-Frost/EldridgeFrost-shop/releases/tag/samplers-2026-12-27) — try before you buy. Want to support the work another way: [GoFundMe](https://gofund.me/53cd59720).
