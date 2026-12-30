@@ -66,3 +66,7 @@ Machinery first: **time to first memory** (first real memory in one tap, in reac
 - [APPS-71-80.md](APPS-71-80.md) — apps 71–80
 - [APPS-81-90.md](APPS-81-90.md) — apps 81–90
 - [APPS-91-100.md](APPS-91-100.md) — apps 91–100
+
+## NeoNexus — free, download the latest HTML
+
+NeoNexus (free, CC BY-NC-ND, source-available, not open source): single-file [neonexus.html](neonexus.html) — libraries per companion, story maker/book export, converters (memory packet, wake prompt, Reveries import), BYOK cloud optional, nothing leaves device unless you press it. Listing: [NEONEXUS.md](NEONEXUS.md). Machinery: time to first memory (stars/pins), temporal bridge, emotion ocean engine, Lucy's tape, thoughts, sparks, automatic summarization, Hotline. Support: GoFundMe https://gofund.me/53cd59720 · Consulting/Agent Memory Audit $49 founding / $149 standard: [AGENT-MEMORY-AUDIT.md](AGENT-MEMORY-AUDIT.md).
