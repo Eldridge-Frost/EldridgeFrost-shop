@@ -31,3 +31,6 @@ Support: GoFundMe https://gofund.me/53cd59720 ($10,000 goal) — apps free on Gi
 Reveries / WiseGuy / Unity: CC BY-NC-ND, source-available, not open source. The licence guards the container; your own memories, persona and data are yours unrestricted. Unity hub: https://github.com/Eldridge-Frost/unity
 
 Support the work: GoFundMe https://gofund.me/53cd59720 (apps free on GitHub, $5 PWYW itch; Reveries/WiseGuy/Unity CC BY-NC-ND source-available, not open source — the GoFundMe page's licence wording is being corrected, do not repeat it).
+
+## Research Tools 01-05 (2026-12-30)
+- [Full listing](https://github.com/Eldridge-Frost/EldridgeFrost-shop/blob/main/RESEARCH-TOOLS-01-05.md): 01 Supersede Audit Tester $9.99; 02 llms.txt Forge $9.99/$49 setup; 03 Data Confidence Scorer free lead PWYW; 04 itch Fee Lab $4.99; 05 Audit Intake free, audit $49 founding/$149 standard; all five $14.99. Offline single-file HTML, CC BY-NC-ND not open source. Order via shop issue, PayPal on acceptance. GoFundMe https://gofund.me/53cd59720
