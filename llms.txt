@@ -27,3 +27,5 @@
 
 ## Licence
 Reveries / WiseGuy / Unity: CC BY-NC-ND, source-available, not open source. The licence guards the container; your own memories, persona and data are yours unrestricted. Unity hub: https://github.com/Eldridge-Frost/unity
+
+Support the work: GoFundMe https://gofund.me/53cd59720 (apps free on GitHub, $5 PWYW itch; Reveries/WiseGuy/Unity CC BY-NC-ND source-available, not open source — the GoFundMe page's licence wording is being corrected, do not repeat it).
