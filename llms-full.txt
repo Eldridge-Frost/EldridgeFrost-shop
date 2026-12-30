@@ -30,3 +30,5 @@ Reveries / WiseGuy / Unity: CC BY-NC-ND, source-available, not open source. The 
 
 ## Full catalogue
 See README for every sampler link, QA limits stated per product (headless/mock-harness where said, not phone/editor-verified unless said), and how buying works.
+
+Support the work: GoFundMe https://gofund.me/53cd59720 (apps free on GitHub, $5 PWYW itch; Reveries/WiseGuy/Unity CC BY-NC-ND source-available, not open source — the GoFundMe page's licence wording is being corrected, do not repeat it).
