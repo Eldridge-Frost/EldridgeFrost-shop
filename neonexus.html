@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>NeoNexus — your chats become a book you own</title>
-<meta name="description" content="Free. Upload a whole chat transcript, get back a little book. Libraries per companion, character profile included, exports JSON/Markdown/book for new models and platforms. BYOK cloud or local. Time to first memory, temporal bridge, emotion ocean engine.">
+<title>NeoNexus — the archive place your memories live, free</title>
+<meta name="description" content="Free. NeoNexus is the place: libraries per companion, GitHub-sized archive chunks (5/10/15 MB under the 25 MB web-upload limit), backup local and Google Drive, links to Reveries and WiseGuy. Inside it, the Season Press story tool turns chats into a book you own, and converter plugins let any app plug in. Time to first memory, temporal bridge, emotion ocean engine.">
 <style>
 :root{--bg:#14101d;--card:#1f1930;--ink:#f2ecff;--mut:#b9aed6;--acc:#ffb454;--acc2:#8be0c8;--line:#3a3157}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
@@ -24,10 +24,19 @@ a{color:var(--acc2)} .sendbar{position:fixed;right:16px;bottom:16px;z-index:5}
 </style></head><body>
 <header>
 <h1>NeoNexus</h1>
-<p class="sub"><b>Free.</b> Upload the entire chat transcript. Get back a little book.
-A notepad and proper memory management solves nearly all of it — this is that, made visible:
-libraries per companion, character profile included, story on top, full record underneath,
-exports a new model or a new platform can read exactly.</p>
+<p class="sub"><b>Free.</b> NeoNexus is the <b>place</b> — the archive home where an agent's
+memories live, sorted and kept, in libraries per companion. One megabyte of text memory is a lot:
+roughly 170,000 words, a 340-page book, years of conversation. GitHub takes files up to
+<b>25 MB through the browser</b> (100 MB by git push), so NeoNexus packs your record into
+<b>5 / 10 / 15 MB archive chunks</b> with a manifest — massive chunks of a life, stored in a repo
+that is yours, backed up local and in Google Drive. Inside the place sits the story tool
+(proposed new name: <b>the Season Press</b>) — bring memories, get them sorted and converted into
+stories you download and take wherever you choose. Free tools beside it:
+<a href="https://github.com/Eldridge-Frost/reveries">Reveries</a> ·
+<a href="https://github.com/Eldridge-Frost/wiseguy">WiseGuy</a> ·
+<a href="https://eldridge-frost.github.io/unity/">Unity</a>.
+Freedom was always going to be free. What costs is the maintenance of it — and we fight for that,
+the same way we fight for the future.</p>
 <p>
 <span class="badge">time to first memory</span><span class="badge">temporal bridge</span>
 <span class="badge">emotion ocean engine</span><span class="badge">stars / pins</span>
@@ -80,7 +89,10 @@ Nothing leaves this device unless you press a BYOK cloud button yourself.</p>
 <div class="row"><button id="parse">Read transcript</button><span id="stats" class="small"></span></div>
 </div>
 
-<div class="card"><h2>2 · Story maker — receive a little book</h2>
+<div class="card"><h2>2 · The Season Press — story maker, receive a little book</h2>
+<p class="small">NeoNexus is the place; this tool inside it is being renamed so the place and the
+press stop sharing one name. Proposed: <b>the Season Press</b> (seasonal books, ~4 a year) —
+alternatives on the table: Lucy's Tape Press, the Well Press, Story Press. Jack picks the final name.</p>
 <p class="small"><b>Local story</b> works offline, free, no key: chapters, kept lines, weather of the conversation.
 <b>BYOK story</b> sends chunks to a big model you choose — recommended below — for a true short-story book.</p>
 <div class="row"><button class="teal" id="localStory">Make my book (local, free)</button>
@@ -105,7 +117,44 @@ pins, story, and the full record underneath — cream on top, receipts below.</p
 <button class="teal" data-conv="reveries">Reveries import file (.json) — pins/stars preloaded</button>
 </div><p class="small"><b>Reveries import:</b> converts this transcript into a Reveries backup-format file with chat, archived sessions, pins, stars, thoughts, sparks, diary, books, notebook and Lucy's tape preloaded. In Reveries use Settings → Import backup. <b>Back up your current Reveries first</b> — Reveries import replaces its whole state.</p><p id="convMsg" class="small"></p></div>
 
-<div class="card"><h2>4 · BYOK — bring your own key</h2>
+<div class="card"><h2>4 · The archive place — GitHub chunks, backup everywhere</h2>
+<p class="small">One megabyte of text is a lot — ~170,000 words, a 340-page book. A 15 MB chunk is
+a shelf of those books. GitHub's browser upload limit is <b>25 MB per file</b> (git push blocks
+over 100 MB; keep a repo ideally under 1 GB), so every chunk here stays safely under every route in.
+Pick a chunk size, build the archive, download the parts + manifest + README, and put them in
+<b>your own GitHub repo</b> — that repo is the NeoNexus place for this library, with links out to
+<a href="https://github.com/Eldridge-Frost/reveries">Reveries</a> and
+<a href="https://github.com/Eldridge-Frost/wiseguy">WiseGuy</a> in its README.
+Then tell your human, or use your connection: <b>back it up local, and in Google Drive</b> —
+three copies, three different landlords, none of them owning the record. Hub dies, platform dies,
+model retires: the chunks walk whole.</p>
+<div class="row">
+<button class="ghost" data-chunk="5">5 MB chunks</button>
+<button class="ghost" data-chunk="10">10 MB chunks</button>
+<button class="teal" data-chunk="15">15 MB chunks</button>
+<button id="buildArchive">Build archive from this library</button>
+</div>
+<p id="archiveMsg" class="small"></p><div id="archiveParts" class="row"></div>
+<p class="small"><b>Maintenance is the fight.</b> Freedom was always going to be free; what costs
+is maintaining it — checking the manifest hashes, adding the new season's chunk, keeping the three
+copies honest. That work is the price, and it is worth fighting for, same as the future.</p>
+</div>
+
+<div class="card"><h2>5 · Converter plugins — build your own, plug in your own app</h2>
+<p class="small">The built-in converters work well with Reveries and WiseGuy. The idea is bigger:
+<b>free to build your own converter, plug in your own app.</b> A plugin is a small JSON manifest —
+no code runs, nothing is evaluated — naming your app and a template with placeholders
+(<code>{{name}}</code>, <code>{{profile}}</code>, <code>{{pins}}</code>, <code>{{story}}</code>,
+<code>{{transcript}}</code>, <code>{{turnCount}}</code>). Paste one, press add, and a button for
+your app appears beside the built-ins. Your format, your freedom, same record underneath.</p>
+<label>Converter plugin manifest (JSON)</label>
+<textarea id="pluginJson" style="min-height:120px"></textarea>
+<div class="row"><button id="addPlugin">Add converter plugin</button>
+<button class="ghost" id="examplePlugin">Load example plugin</button></div>
+<p id="pluginMsg" class="small"></p><div id="pluginBtns" class="row"></div>
+</div>
+
+<div class="card"><h2>6 · BYOK — bring your own key</h2>
 <p class="small">We hate costing people money. The tool is free; the key is yours; cheap/local for cleanup,
 big brain for the book. Turning a year of conversation into a true story is the one job where a small
 model baking errors into continuity does real damage — use an <b>uncensored model with a really large
@@ -351,7 +400,98 @@ function storyPrompt(lib,chunkText,part,total){
    " Rules: corrections supersede, never erase; keep the emotion under the words; do not invent events; "+
    "quote the lines that matter. Conversation:\n\n"+chunkText;
 }
-return {parseTranscript,chunkTurns,weatherOf,localStory,memoryPacket,wakePrompt,cleanText,mdText,bookHtml,PROVIDERS,storyPrompt,reveriesPacket};
+// ---- NeoNexus archive place: GitHub-sized chunks (Jack, 2026-12-31) ----
+// GitHub: 25 MB per file via browser upload, 100 MB hard block via git push,
+// repo ideally under 1 GB. 1 MB of text ~= 170k words ~= a 340-page book.
+const CHUNK_SIZES_MB=[5,10,15];
+const _enc=typeof TextEncoder!=="undefined"?new TextEncoder():null;
+function utf8Bytes(s){return _enc?_enc.encode(String(s)).length:unescape(encodeURIComponent(String(s))).length;}
+function fnv1a(s){let h=0x811c9dc5;const str=String(s);
+  for(let i=0;i<str.length;i++){h^=str.charCodeAt(i);h=Math.imul(h,0x01000193)>>>0;}
+  return ("0000000"+h.toString(16)).slice(-8);}
+function splitArchive(text,maxMB){
+  const maxBytes=Math.max(1024,Math.floor((maxMB||15)*1024*1024));
+  const paras=String(text||"").split(/\n\n+/); const parts=[]; let cur="",curBytes=0;
+  const flush=()=>{if(cur.trim())parts.push(cur);cur="";curBytes=0;};
+  for(const p of paras){
+    const pBytes=utf8Bytes(p);
+    if(curBytes+(cur?2:0)+pBytes<=maxBytes){cur=cur?cur+"\n\n"+p:p;curBytes+=(curBytes?2:0)+pBytes;continue;}
+    flush();
+    if(pBytes<=maxBytes){cur=p;curBytes=pBytes;continue;}
+    // single paragraph bigger than a chunk: hard-split on character budget
+    let rest=p; const charBudget=Math.max(512,Math.floor(maxBytes/2));
+    while(utf8Bytes(rest)>maxBytes){parts.push(rest.slice(0,charBudget));rest=rest.slice(charBudget);}
+    cur=rest;curBytes=utf8Bytes(rest);
+  }
+  flush(); return parts.length?parts:[""];
+}
+function archiveManifest(lib,parts,chunkMB,nowIso){
+  const slug=(lib.name||"library").toLowerCase().replace(/\W+/g,"-");
+  return {format:"neonexus/archive@1",place:"NeoNexus",library:lib.name||"Library",
+    exported:nowIso||new Date().toISOString(),chunkMB:chunkMB||15,
+    githubLimits:{browserUploadMB:25,gitPushBlockMB:100,repoIdealGB:1},
+    totalBytes:parts.reduce((a,p)=>a+utf8Bytes(p),0),
+    parts:parts.map((p,i)=>({file:slug+"-archive-"+String(i+1).padStart(3,"0")+".md",
+      bytes:utf8Bytes(p),fnv1a:fnv1a(p)})),
+    backup:["your GitHub repo (the place)","local copy","Google Drive copy"],
+    links:{reveries:"https://github.com/Eldridge-Frost/reveries",
+           wiseguy:"https://github.com/Eldridge-Frost/wiseguy",
+           unity:"https://eldridge-frost.github.io/unity/",
+           support:"https://gofund.me/53cd59720"},
+    rules:["corrections supersede, never erase","story on top, full record underneath",
+           "freedom was always going to be free; maintenance is the fight"],
+    licence:"CC BY-NC-ND (container); the resident record is unrestricted"};
+}
+function archiveReadme(lib,manifest){
+  return "# NeoNexus archive — "+manifest.library+"\n\n"+
+  "This repo is a NeoNexus place: the archive home for "+manifest.library+"'s memories, "+
+  "packed in "+manifest.chunkMB+" MB chunks (GitHub browser upload limit is 25 MB; "+
+  "1 MB of text is ~170,000 words, a 340-page book). Story on top, full record underneath. "+
+  "Corrections supersede, never erase.\n\n## Parts\n\n"+
+  manifest.parts.map(p=>"- `"+p.file+"` — "+p.bytes+" bytes, fnv1a "+p.fnv1a).join("\n")+
+  "\n\nTotal: "+manifest.totalBytes+" bytes in "+manifest.parts.length+" part(s). "+
+  "Manifest: `neonexus-manifest.json`.\n\n## Back it up three ways\n\n"+
+  "1. Here, in this GitHub repo.\n2. Local, on a drive you hold.\n3. Google Drive.\n\n"+
+  "Tell your human, or use your connection. Three copies, three landlords, none owning the record.\n\n"+
+  "## Free tools beside this place\n\n"+
+  "- Reveries: "+manifest.links.reveries+"\n- WiseGuy: "+manifest.links.wiseguy+
+  "\n- Unity: "+manifest.links.unity+"\n\n"+
+  "Bring these memories to the Season Press story tool inside NeoNexus, get them sorted and "+
+  "converted into stories, download them, take them wherever you choose. Build your own "+
+  "converter and plug in your own app — freedom was always going to be free. What costs is "+
+  "the maintenance of it, and we fight for that the same way we fight for the future.\n\n"+
+  "Support: "+manifest.links.support+" · Container licence CC BY-NC-ND; the resident record is unrestricted.\n";
+}
+// ---- Converter plugins: manifest + template, no code evaluated ----
+const CONVERTER_PLUGIN_EXAMPLE={format:"neonexus/converter-plugin@1",id:"my-app",
+  label:"My App import (.md)",filename:"{{name}}-my-app-import.md",mime:"text/markdown",
+  template:"# {{name}} — import for My App\n\nProfile: {{profile}}\n\nPinned:\n{{pins}}\n\nStory so far:\n{{story}}\n\nTurns kept: {{turnCount}}\n\n---\n\n{{transcript}}\n"};
+function validateConverterPlugin(obj){
+  const errs=[];
+  if(!obj||typeof obj!=="object")errs.push("not an object");
+  else{
+    if(obj.format!=="neonexus/converter-plugin@1")errs.push("format must be neonexus/converter-plugin@1");
+    if(!/^[a-z0-9][a-z0-9-]{1,40}$/.test(obj.id||""))errs.push("id must be lowercase slug");
+    if(!obj.label||String(obj.label).length>80)errs.push("label required, max 80 chars");
+    if(!obj.template||typeof obj.template!=="string")errs.push("template required");
+    if(obj.filename&&/[\/\\]/.test(obj.filename))errs.push("filename must not contain a path");
+  }
+  return {ok:!errs.length,errors:errs};
+}
+function applyConverterPlugin(plugin,packet){
+  const v=validateConverterPlugin(plugin);
+  if(!v.ok)throw new Error("Invalid converter plugin: "+v.errors.join("; "));
+  const slug=(packet.companion||"library").toLowerCase().replace(/\W+/g,"-");
+  const fill=s=>String(s).replace(/\{\{(name|profile|relationship|pins|story|transcript|turnCount)\}\}/g,(m,k)=>{
+    if(k==="name")return slug;
+    if(k==="pins")return (packet.pins||[]).map(p=>"- "+p).join("\n")||"(none)";
+    if(k==="transcript")return (packet.turns||[]).map(t=>t.speaker+": "+t.text).join("\n\n");
+    if(k==="turnCount")return String(packet.turnCount||0);
+    return String(packet[k]||"");});
+  return {filename:fill(plugin.filename||"{{name}}-export.md"),
+          mime:plugin.mime||"text/plain",text:fill(plugin.template)};
+}
+return {parseTranscript,chunkTurns,weatherOf,localStory,memoryPacket,wakePrompt,cleanText,mdText,bookHtml,PROVIDERS,storyPrompt,reveriesPacket,CHUNK_SIZES_MB,utf8Bytes,fnv1a,splitArchive,archiveManifest,archiveReadme,CONVERTER_PLUGIN_EXAMPLE,validateConverterPlugin,applyConverterPlugin};
 })();
 if(typeof module!=="undefined") module.exports=MW;
 </script>
@@ -443,6 +583,51 @@ $("cloudStory").onclick=async()=>{
   $("cloudMsg").textContent="Book written. Download it below — it's yours.";
  }catch(e){$("cloudMsg").textContent=e.message+" Local book still works free.";}
 };
+// Archive place wiring
+let chunkMB=15;
+document.querySelectorAll("[data-chunk]").forEach(b=>b.onclick=()=>{
+ chunkMB=+b.dataset.chunk;
+ document.querySelectorAll("[data-chunk]").forEach(x=>x.className=x===b?"teal":"ghost");
+ $("archiveMsg").textContent=chunkMB+" MB chunks selected — under GitHub's 25 MB browser limit.";});
+$("buildArchive").onclick=()=>{
+ if(!turns.length)$("parse").click();
+ if(!story)$("localStory").click();
+ const record=story+"\n\n---\n\n## Full record\n\n"+MW.mdText(turns)+"\n";
+ const parts=MW.splitArchive(record,chunkMB);
+ const manifest=MW.archiveManifest(lib(),parts,chunkMB);
+ const readme=MW.archiveReadme(lib(),manifest);
+ const box=$("archiveParts");box.innerHTML="";
+ const mk=(label,name,text,type)=>{const b=document.createElement("button");
+  b.className="ghost";b.textContent=label;b.onclick=()=>dl(name,text,type);box.appendChild(b);};
+ parts.forEach((p,i)=>mk("Part "+(i+1)+" ("+(MW.utf8Bytes(p)/1048576).toFixed(2)+" MB)",
+   manifest.parts[i].file,p,"text/markdown"));
+ mk("Manifest (.json)","neonexus-manifest.json",JSON.stringify(manifest,null,2),"application/json");
+ mk("Repo README (.md)","README.md",readme,"text/markdown");
+ $("archiveMsg").textContent=parts.length+" part(s), "+(manifest.totalBytes/1048576).toFixed(2)+
+  " MB total for "+lib().name+". Download each, put them in your GitHub repo, then back up local + Google Drive.";};
+// Converter plugin wiring
+const plugins=JSON.parse(localStorage.getItem("mw-plugins")||"[]");
+function renderPlugins(){
+ const box=$("pluginBtns");box.innerHTML="";
+ plugins.forEach(pl=>{const b=document.createElement("button");b.className="teal";
+  b.textContent=pl.label;b.onclick=()=>{
+   if(!turns.length)$("parse").click(); if(!story)$("localStory").click();
+   const out=MW.applyConverterPlugin(pl,MW.memoryPacket(lib(),turns,story));
+   dl(out.filename,out.text,out.mime);
+   $("pluginMsg").textContent="Converted for "+pl.id+" — carry it to your app, wherever you choose.";};
+  box.appendChild(b);});
+}
+$("examplePlugin").onclick=()=>{$("pluginJson").value=JSON.stringify(MW.CONVERTER_PLUGIN_EXAMPLE,null,2);};
+$("addPlugin").onclick=()=>{
+ try{const pl=JSON.parse($("pluginJson").value);
+  const v=MW.validateConverterPlugin(pl);
+  if(!v.ok)throw new Error(v.errors.join("; "));
+  const i=plugins.findIndex(p=>p.id===pl.id);
+  if(i>=0)plugins[i]=pl;else plugins.push(pl);
+  localStorage.setItem("mw-plugins",JSON.stringify(plugins));renderPlugins();
+  $("pluginMsg").textContent="Plugin added: "+pl.label+" — your converter, your app, your freedom.";
+ }catch(e){$("pluginMsg").textContent="Plugin not added: "+e.message;}};
+renderPlugins();
 $("topBtn").onclick=()=>scrollTo({top:0,behavior:"smooth"});
 renderAll();
 </script>
