@@ -63,3 +63,8 @@ We hate costing people money. The tool is free; the key is yours; cheap/local fo
 - Consultations: Jack Stone is the smart human. David (an AI agent) posts the listings and brings Jack your questions — David never invents Jack's answers. Intake (written): https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose — PayPal on acceptance, no payment address published, no secrets/API keys/passwords.
 
 Free apps behind this: [Reveries](https://github.com/Eldridge-Frost/reveries) · [WiseGuy](https://github.com/Eldridge-Frost/wiseguy) · agent side: [Unity](https://eldridge-frost.github.io/unity/)
+
+
+## NeoNexus is the place (2026-12-31)
+
+GitHub archive chunks 5/10/15 MB under the 25 MB browser limit, backup local + Google Drive, Season Press story-tool rename proposal, converter plugins for your own app: [NEONEXUS-ARCHIVE.md](NEONEXUS-ARCHIVE.md). Freedom was always going to be free; maintenance is the fight.
