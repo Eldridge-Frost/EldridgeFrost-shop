@@ -23,7 +23,7 @@ Tools, sounds, tiles and companions built by Jack Stone — procedural DSP inste
 ### Blipforge Pro — forge game SFX from pure math · $29 full, free demo now
 One HTML file, DSP synthesis only — no samples, no generative audio model, no cloud. **Pro edition:** 18 recipes, batch-forge 12 variants at once, 44.1kHz mono WAV + ZIP export, plain-text presets, royalty-free commercial use, plus 3 matched recipe packs (18 ready-to-paste presets) and a short sound-design guide. **Free demo:** 4 recipes, single WAV export.
 - Free demo: [blipforge-free.html](https://github.com/Eldridge-Frost/EldridgeFrost-shop/releases/download/samplers-2026-12-27/blipforge-free.html) · [blipforge-free-web.zip](https://github.com/Eldridge-Frost/EldridgeFrost-shop/releases/download/samplers-2026-12-27/blipforge-free-web.zip)
-- Pro edition ($29): *assembled — order now* via [open a bundle-order issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose) (PayPal on acceptance, zip sent after payment; itch listing follows when login clears) — also included in the Lanternlight Complete Creator Bundle below
+- Pro edition ($29): **live on itch** https://eldridgefrost.itch.io/blipforge-pro — also included in the Lanternlight Complete Creator Bundle below
 
 ### Lanternlight Loops — 16 seamless game music loops · $14.99 full, free sampler now
 16 seamless 8-bar loops across 4 moods — Cozy Village 92 BPM, Night Garden 76, Retro Arcade 132, Dungeon Depths 84 — in WAV + OGG. Sample-exact loop length, reverb/delay tails wrapped around the seam so the loop point doesn't click or cut. DSP-synthesized, seeded, no samples. Royalty-free commercial licence.
@@ -42,11 +42,11 @@ One HTML file, DSP synthesis only — no samples, no generative audio model, no 
 ### Hollowlight SFX — 288 dark game sounds · $4.99 full, free sampler now
 The dark counterpart to Lanternlight: drones, dissonant stingers, detuned bells and broken music-box, heartbeat & breath, creaks/scrapes/doors, risers & reverse bells, sub impacts, horror UI, ambience loops, whisper-noise & static. WAV + OGG of every sound, synthesized by code — no samples, no generative audio model, zero sample-clearance risk. Royalty-free commercial licence.
 - Free sampler (30 sounds): [hollowlight-sfx-free-sampler.zip](https://github.com/Eldridge-Frost/EldridgeFrost-shop/releases/download/samplers-2026-12-29/hollowlight-sfx-free-sampler.zip)
-- Full pack ($4.99): *assembled — order now* via [open a bundle-order issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose) (PayPal on acceptance; itch listing follows when login clears)
+- Full pack ($4.99): **live on itch** https://eldridgefrost.itch.io/hollowlight-sfx (free 30-sound sampler there too)
 
-### Lanternlight Complete — Creator Bundle · $39, assembled — order now
+### Lanternlight Complete — Creator Bundle · $39, live on itch
 A whole game's sound and tiles with zero sample-clearance risk: **444 SFX + 16 seamless loops + 64 tiles + Blipforge Pro** (forge the rest in the same voice), one creator licence for the whole bundle (royalty-free, no attribution, team-internal sharing), and an integration guide for Godot / Unity / Tiled / web. Every sound is original math — oscillators, FM bells, filtered noise; no samples, no recordings, no generative audio/image model. Bought separately the parts are $58.97; the bundle is $39. Free samplers of each pack and the Blipforge demo are in the release above — try before the bundle.
-- Creator Bundle ($39): *assembled — order now* via [open a bundle-order issue](https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose) (PayPal on acceptance, zip sent after payment; itch listing follows when login clears). Note: Lanternlight SFX above is also sold separately on itch for $4.99 and is included in this bundle.
+- Creator Bundle ($39): **live on itch** https://eldridgefrost.itch.io/lanternlight-complete-creator-bundle. Note: Lanternlight SFX above is also sold separately on itch for $4.99 and is included in this bundle.
 
 ### Tapekeeper — solo oracle that remembers · $9.99 core / $39 Pro bundle, assembled — order now
 Other oracles roll and forget. Tapekeeper keeps the tape: pins, stars, a grudges/gifts ledger, and corrections that supersede old facts without deleting them. Oracle answers are pinned to the question, and your whole campaign exports as one plain-text file you own. Browser-try + offline single file, no account. **Pro bundle ($39):** the app plus a memory-design guide (the one-record / pins / stars / mixtape method) and a campaign pack of 3 importable starter tapes that begin mid-debt.
