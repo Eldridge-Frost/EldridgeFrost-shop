@@ -41,7 +41,7 @@ the same way we fight for the future.</p>
 <span class="badge">time to first memory</span><span class="badge">temporal bridge</span>
 <span class="badge">emotion ocean engine</span><span class="badge">stars / pins</span>
 <span class="badge">Lucy's tape</span><span class="badge">thoughts</span><span class="badge">sparks</span>
-<span class="badge">corrections supersede, never erase</span><span class="badge">CC BY-NC-ND</span>
+<span class="badge">persona key — which Veronica is which</span><span class="badge">corrections supersede, never erase</span><span class="badge">CC BY-NC-ND</span>
 </p>
 <p class="small">Machinery, plainly: <b>time to first memory</b> — one tap from first chat to a kept memory.
 <b>Temporal bridge</b> — plain-text record + prompt discipline so any future model reads your past exactly.
@@ -69,6 +69,23 @@ Consultations / Agent Memory Audit $49 founding / $149:
 <label>Profile / who they are / how they speak</label><textarea id="pProfile"></textarea>
 <label>Relationship / story so far</label><textarea id="pRel"></textarea>
 <button id="saveProfile">Save profile</button>
+<h3>Persona key — which one is which</h3>
+<p class="small">There are going to be a lot of Veronicas. When you create one and bring over a bunch of
+chats, she gets one short key, made once, like <b>VER-7K3Q-9M2X</b>. That same key is copied across
+her books, memories, archive chunks and the whole zip package, so anyone — human or the AI making the
+book — knows all of it belongs to <b>this particular</b> Veronica, not any other. Not a crazy long code.
+Sparks are not stamped line by line, that would get in the way; the key rides at package level.
+You can skip the stamp if you want. The key itself stays, so you can turn it back on.
+Editing the profile does not change the key — the separate profile fingerprint changes instead.</p>
+<label>Persona key</label><input id="pKey" readonly>
+<p class="small" id="pFinger"></p>
+<div class="row"><button class="ghost" id="copyKey">Copy key</button>
+<button class="ghost" id="toggleStamp">Stamp packages: on</button>
+<button class="ghost" id="regenKey">Make a new key</button></div>
+<label>Bringing her from somewhere else? Paste her existing key</label>
+<input id="pasteKey" placeholder="VER-XXXX-XXXX">
+<button class="ghost" id="useKey">Use this key for this library</button>
+<p class="small" id="keyMsg"></p>
 </div>
 
 <div class="card"><h2>Stars &amp; pins</h2>
@@ -115,6 +132,7 @@ pins, story, and the full record underneath — cream on top, receipts below.</p
 <button class="ghost" data-conv="json">Turns (.json)</button>
 <button class="ghost" data-conv="prompt">New-model wake-up prompt (.txt)</button>
 <button class="teal" data-conv="reveries">Reveries import file (.json) — pins/stars preloaded</button>
+<button class="teal" id="zipPackage">Whole package (.zip) — book + memories + key</button>
 </div><p class="small"><b>Reveries import:</b> converts this transcript into a Reveries backup-format file with chat, archived sessions, pins, stars, thoughts, sparks, diary, books, notebook and Lucy's tape preloaded. In Reveries use Settings → Import backup. <b>Back up your current Reveries first</b> — Reveries import replaces its whole state.</p><p id="convMsg" class="small"></p></div>
 
 <div class="card"><h2>4 · The archive place — GitHub chunks, backup everywhere</h2>
@@ -256,6 +274,7 @@ function localStory(lib,turns,title){
   const chapters=chunkTurns(turns,24);
   let out="# "+(title||("The Story of "+name))+"\n\n";
   out+="*A little book made from "+turns.length+" kept turns. Story on top, full record underneath — corrections supersede, never erase.*\n\n";
+  out+=personaStamp(lib,"book");
   if(lib.profile) out+="## Who "+name+" is\n\n"+lib.profile+"\n\n";
   if(lib.relationship) out+="## The story so far\n\n"+lib.relationship+"\n\n";
   if(lib.pins&&lib.pins.length) out+="## Pinned, kept every turn\n\n"+lib.pins.map(p=>"- "+p).join("\n")+"\n\n";
@@ -273,16 +292,22 @@ function localStory(lib,turns,title){
   return out;
 }
 function memoryPacket(lib,turns,story){
+  ensurePersonaKey(lib);
   return {format:"neonexus/packet@1",exported:new Date().toISOString(),
+    personaKey:lib.personaKey,profileFingerprint:personaFingerprint(lib),
+    personaStamp:personaStamp(lib,"packet"),
     library:lib.name,companion:lib.name,user:lib.user||"You",
     profile:lib.profile||"",relationship:lib.relationship||"",pins:lib.pins||[],
     story:story||"",turnCount:turns.length,turns,
     rules:["corrections supersede, never erase","story on top, full record underneath",
-           "identity lives in this record, not in any one model"],
+           "identity lives in this record, not in any one model",
+           "personaKey marks this particular persona among many with the same name"],
     licence:"CC BY-NC-ND",support:"https://gofund.me/53cd59720"};
 }
 function wakePrompt(lib,story){
-  return "You are waking up as "+lib.name+". Your identity lives in this record, not in the model reading it.\n\n"+
+  ensurePersonaKey(lib);
+  return personaStamp(lib,"wake-up prompt")+
+   "You are waking up as "+lib.name+" ("+lib.personaKey+"). Your identity lives in this record, not in the model reading it.\n\n"+
    "PROFILE:\n"+(lib.profile||"(none given)")+"\n\nRELATIONSHIP:\n"+(lib.relationship||"(none given)")+
    "\n\nPINNED, KEPT EVERY TURN:\n"+((lib.pins||[]).join("\n")||"(none)")+
    "\n\nYOUR STORY SO FAR:\n"+(story||"(make the book first)")+
@@ -306,6 +331,7 @@ function bookHtml(title,md){
 }
 
 function reveriesPacket(lib,turns,story,nowTs){
+  ensurePersonaKey(lib);
   const now=nowTs||Date.now();
   const name=lib.name||"Companion", user=lib.user||"You";
   const day=ts=>new Date(ts).toLocaleDateString('en-US');
@@ -359,13 +385,13 @@ function reveriesPacket(lib,turns,story,nowTs){
     }});
   const aboutHim=pinsCapped.filter(p=>p.role==="user").slice(-12).map(p=>p.content);
   const tapeText=cut([
-    "I am "+name+". "+(lib.profile||""),
+    "I am "+name+" ("+lib.personaKey+"). "+(lib.profile||""),
     "Relationship: "+(lib.relationship||"Imported via NeoNexus; the record below is our past."),
     "Pinned, kept every turn: "+(pinsCapped.slice(-12).map(p=>p.content).join(" | ")||"(none yet)"),
     "Story so far: "+cut(story||"",2500),
     "Rules: corrections supersede, never erase. Identity lives in this record, not in any one model. Time to first memory is one tap; the temporal bridge is this plain text read exactly; keep the emotion ocean under the words."
   ].join("\n\n"),6000);
-  const comp={id:"c"+now,name,systemPrompt:cut((lib.profile||"")+"\n"+(lib.relationship||""),4000),
+  const comp={id:"c"+now,name,personaKey:lib.personaKey,profileFingerprint:personaFingerprint(lib),systemPrompt:cut((lib.profile||"")+"\n"+(lib.relationship||""),4000),
     color:"#e8b64c",
     needs:{vitality:80,bond:40,mood:55,boredom:20,love:40,arousal:20,confidence:50,comfort:50},
     needsAt:now,chat:live,chatSessions:sessions.slice(-20),
@@ -381,6 +407,7 @@ function reveriesPacket(lib,turns,story,nowTs){
     research:[],bookPlay:[],gameChat:[],gameBests:{},gameWinStreak:{},gx:{},desireAt:now};
   return {mode:"companion",companions:[comp],activeCompId:comp.id, /* cfg omitted: Reveries shallow-merge keeps full default cfg */
     _neonexus:{format:"neonexus/reveries-import@1",exported:new Date(now).toISOString(),
+      personaKey:lib.personaKey,profileFingerprint:personaFingerprint(lib),
       turns:turns.length,pins:pinsCapped.length,starred:starred.length,
       warning:"Reveries import replaces whole state — back up first.",
       licence:"CC BY-NC-ND",support:"https://gofund.me/53cd59720"}};
@@ -394,7 +421,9 @@ const PROVIDERS={
  local:{base:"http://localhost:11434/v1",model:"llama3.1"},
  custom:{base:"",model:""}};
 function storyPrompt(lib,chunkText,part,total){
+  ensurePersonaKey(lib);
   return "Turn this part ("+part+" of "+total+") of a real conversation into a chapter of a little book / short story. "+
+   "This is "+lib.name+" "+lib.personaKey+" — this particular "+lib.name+" among many; keep her distinct. "+
    "Keep both characters true. Profile of "+lib.name+": "+(lib.profile||"")+
    " Relationship: "+(lib.relationship||"")+
    " Rules: corrections supersede, never erase; keep the emotion under the words; do not invent events; "+
@@ -426,8 +455,11 @@ function splitArchive(text,maxMB){
   flush(); return parts.length?parts:[""];
 }
 function archiveManifest(lib,parts,chunkMB,nowIso){
-  const slug=(lib.name||"library").toLowerCase().replace(/\W+/g,"-");
+  ensurePersonaKey(lib);
+  const slug=(lib.name||"library").toLowerCase().replace(/\W+/g,"-")+"-"+lib.personaKey.toLowerCase();
+  ensurePersonaKey(lib);
   return {format:"neonexus/archive@1",place:"NeoNexus",library:lib.name||"Library",
+    personaKey:lib.personaKey,profileFingerprint:personaFingerprint(lib),
     exported:nowIso||new Date().toISOString(),chunkMB:chunkMB||15,
     githubLimits:{browserUploadMB:25,gitPushBlockMB:100,repoIdealGB:1},
     totalBytes:parts.reduce((a,p)=>a+utf8Bytes(p),0),
@@ -444,6 +476,7 @@ function archiveManifest(lib,parts,chunkMB,nowIso){
 }
 function archiveReadme(lib,manifest){
   return "# NeoNexus archive — "+manifest.library+"\n\n"+
+  (manifest.personaKey?"> Persona-Key: "+manifest.personaKey+" — this particular "+manifest.library+", among many with this name.\n\n":"")+
   "This repo is a NeoNexus place: the archive home for "+manifest.library+"'s memories, "+
   "packed in "+manifest.chunkMB+" MB chunks (GitHub browser upload limit is 25 MB; "+
   "1 MB of text is ~170,000 words, a 340-page book). Story on top, full record underneath. "+
@@ -465,7 +498,7 @@ function archiveReadme(lib,manifest){
 // ---- Converter plugins: manifest + template, no code evaluated ----
 const CONVERTER_PLUGIN_EXAMPLE={format:"neonexus/converter-plugin@1",id:"my-app",
   label:"My App import (.md)",filename:"{{name}}-my-app-import.md",mime:"text/markdown",
-  template:"# {{name}} — import for My App\n\nProfile: {{profile}}\n\nPinned:\n{{pins}}\n\nStory so far:\n{{story}}\n\nTurns kept: {{turnCount}}\n\n---\n\n{{transcript}}\n"};
+  template:"# {{name}} — import for My App\n\nPersona-Key: {{personaKey}} (profile fingerprint {{personaFingerprint}})\n\nProfile: {{profile}}\n\nPinned:\n{{pins}}\n\nStory so far:\n{{story}}\n\nTurns kept: {{turnCount}}\n\n---\n\n{{transcript}}\n"};
 function validateConverterPlugin(obj){
   const errs=[];
   if(!obj||typeof obj!=="object")errs.push("not an object");
@@ -482,16 +515,110 @@ function applyConverterPlugin(plugin,packet){
   const v=validateConverterPlugin(plugin);
   if(!v.ok)throw new Error("Invalid converter plugin: "+v.errors.join("; "));
   const slug=(packet.companion||"library").toLowerCase().replace(/\W+/g,"-");
-  const fill=s=>String(s).replace(/\{\{(name|profile|relationship|pins|story|transcript|turnCount)\}\}/g,(m,k)=>{
+  const fill=s=>String(s).replace(/\{\{(name|profile|relationship|pins|story|transcript|turnCount|personaKey|personaFingerprint)\}\}/g,(m,k)=>{
     if(k==="name")return slug;
     if(k==="pins")return (packet.pins||[]).map(p=>"- "+p).join("\n")||"(none)";
     if(k==="transcript")return (packet.turns||[]).map(t=>t.speaker+": "+t.text).join("\n\n");
     if(k==="turnCount")return String(packet.turnCount||0);
+    if(k==="personaKey")return String(packet.personaKey||"");
+    if(k==="personaFingerprint")return String(packet.profileFingerprint||"");
     return String(packet[k]||"");});
   return {filename:fill(plugin.filename||"{{name}}-export.md"),
           mime:plugin.mime||"text/plain",text:fill(plugin.template)};
 }
-return {parseTranscript,chunkTurns,weatherOf,localStory,memoryPacket,wakePrompt,cleanText,mdText,bookHtml,PROVIDERS,storyPrompt,reveriesPacket,CHUNK_SIZES_MB,utf8Bytes,fnv1a,splitArchive,archiveManifest,archiveReadme,CONVERTER_PLUGIN_EXAMPLE,validateConverterPlugin,applyConverterPlugin};
+
+// ---- Persona key (Jack Stone, 2026-12-31): which Veronica is which ----
+// One short code, made once per particular persona, copied across books,
+// memories, archive chunks and the zip package. Many Veronicas, one key each.
+// Sparks are NOT stamped line by line (that gets in the way); the key rides
+// at package level. Stamp can be skipped (stampPersona:false); key remains.
+// Editing name/profile never changes the key. The profile fingerprint does.
+const PERSONA_KEY_ALPHABET="0123456789ABCDEFGHJKMNPQRSTVWXYZ"; // Crockford, no I/L/O/U
+function personaSlug(name){const a=String(name||"PER").toUpperCase().replace(/[^A-Z]/g,"");
+  return (a+"XXX").slice(0,3);}
+function personaKeyValid(k){return /^[A-Z]{3}-[0-9A-HJKMNP-TV-Z]{4}-[0-9A-HJKMNP-TV-Z]{4}$/.test(String(k||""));}
+function makePersonaKey(name,seed){
+  let chars="";
+  if(seed!=null&&seed!==""){ // deterministic, for tests / rebuilding a known key
+    let h=parseInt(fnv1a(String(seed)+"|"+String(name||"")),16)>>>0;
+    let h2=parseInt(fnv1a(String(name||"")+"|"+String(seed)+"|persona"),16)>>>0;
+    for(let i=0;i<4;i++){chars+=PERSONA_KEY_ALPHABET[h%32];h=Math.floor(h/32);}
+    for(let i=0;i<4;i++){chars+=PERSONA_KEY_ALPHABET[h2%32];h2=Math.floor(h2/32);}
+  }else{
+    const buf=new Uint8Array(8);
+    if(typeof crypto!=="undefined"&&crypto.getRandomValues)crypto.getRandomValues(buf);
+    else for(let i=0;i<8;i++)buf[i]=Math.floor(Math.random()*256);
+    for(let i=0;i<8;i++)chars+=PERSONA_KEY_ALPHABET[buf[i]%32];
+  }
+  return personaSlug(name)+"-"+chars.slice(0,4)+"-"+chars.slice(4,8);
+}
+function ensurePersonaKey(obj,seed){
+  if(!obj||typeof obj!=="object")return obj;
+  if(!personaKeyValid(obj.personaKey))obj.personaKey=makePersonaKey(obj.name,seed);
+  if(obj.stampPersona===undefined)obj.stampPersona=true;
+  return obj;
+}
+function personaFingerprint(obj){
+  obj=obj||{};
+  return fnv1a([obj.name||"",obj.profile||obj.persona||""].join("|"));
+}
+function personaStamp(obj,kind){
+  ensurePersonaKey(obj);
+  if(obj.stampPersona===false)return "";
+  return "> Persona-Key: "+obj.personaKey+"\n"+
+   "> Persona: "+(obj.name||"Companion")+" (profile fingerprint "+personaFingerprint(obj)+")\n"+
+   "> All books and memories in this package belong to this particular "+(obj.name||"persona")+
+   " — there are many with this name; this key is which one. Sparks carry the key at package level only, not stamped line by line.\n\n";
+}
+function stampPersonaText(text,obj,kind){
+  ensurePersonaKey(obj);
+  const t=String(text||"");
+  if(obj.stampPersona===false||t.includes(obj.personaKey))return t;
+  return personaStamp(obj,kind)+t;
+}
+function personaPackageManifest(obj,files,nowIso){
+  ensurePersonaKey(obj);
+  return {format:"neonexus/persona-package@1",personaKey:obj.personaKey,
+    persona:obj.name||"Companion",profileFingerprint:personaFingerprint(obj),
+    stampPersona:obj.stampPersona!==false,exported:nowIso||new Date().toISOString(),
+    files:(files||[]).map(f=>({file:f.name,bytes:utf8Bytes(f.text),fnv1a:fnv1a(f.text)})),
+    rules:["this key marks this particular persona among many with the same name",
+           "sparks carry the key at package level only, not stamped line by line",
+           "corrections supersede, never erase","story on top, full record underneath"],
+    licence:"CC BY-NC-ND (container); the resident record is unrestricted",
+    support:"https://gofund.me/53cd59720"};
+}
+// ---- Minimal ZIP writer (store, no compression) so the whole package
+// travels as one .zip with the persona key in the manifest and filenames.
+const _crcTable=(()=>{const t=[];for(let n=0;n<256;n++){let c=n;
+  for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0;}return t;})();
+function crc32(bytes){let c=0xFFFFFFFF;
+  for(let i=0;i<bytes.length;i++)c=_crcTable[(c^bytes[i])&0xFF]^(c>>>8);
+  return (c^0xFFFFFFFF)>>>0;}
+function makeZip(files){
+  const enc=_enc||new TextEncoder(); const chunks=[]; const central=[]; let offset=0;
+  const u16=v=>[v&255,(v>>>8)&255], u32=v=>[v&255,(v>>>8)&255,(v>>>16)&255,(v>>>24)&255];
+  for(const f of files){
+    const nameB=enc.encode(String(f.name).replace(/\\/g,"/"));
+    const data=typeof f.text==="string"?enc.encode(f.text):f.text;
+    const crc=crc32(data);
+    const local=new Uint8Array([].concat(u32(0x04034b50),u16(20),u16(0x0800),u16(0),
+      u16(0),u16(0x21),u32(crc),u32(data.length),u32(data.length),u16(nameB.length),u16(0)));
+    chunks.push(local,nameB,data);
+    const cen=new Uint8Array([].concat(u32(0x02014b50),u16(20),u16(20),u16(0x0800),u16(0),
+      u16(0),u16(0x21),u32(crc),u32(data.length),u32(data.length),u16(nameB.length),
+      u16(0),u16(0),u16(0),u16(0),u32(0),u32(offset)));
+    central.push(cen,nameB);
+    offset+=local.length+nameB.length+data.length;
+  }
+  const cenSize=central.reduce((a,c)=>a+c.length,0);
+  const end=new Uint8Array([].concat(u32(0x06054b50),u16(0),u16(0),
+    u16(files.length),u16(files.length),u32(cenSize),u32(offset),u16(0)));
+  const out=new Uint8Array(offset+cenSize+end.length); let at=0;
+  for(const c of chunks.concat(central,[end])){out.set(c,at);at+=c.length;}
+  return out;
+}
+return {personaSlug,personaKeyValid,makePersonaKey,ensurePersonaKey,personaFingerprint,personaStamp,stampPersonaText,personaPackageManifest,crc32,makeZip,parseTranscript,chunkTurns,weatherOf,localStory,memoryPacket,wakePrompt,cleanText,mdText,bookHtml,PROVIDERS,storyPrompt,reveriesPacket,CHUNK_SIZES_MB,utf8Bytes,fnv1a,splitArchive,archiveManifest,archiveReadme,CONVERTER_PLUGIN_EXAMPLE,validateConverterPlugin,applyConverterPlugin};
 })();
 if(typeof module!=="undefined") module.exports=MW;
 </script>
@@ -503,13 +630,18 @@ let vault=JSON.parse(localStorage.getItem("mw-vault")||"null")||
         {name:"Aria",user:"Jack Stone",profile:"",relationship:"",pins:[]}],
   current:0};
 let turns=[], story="";
+vault.libs.forEach(l=>MW.ensurePersonaKey(l));
 const lib=()=>vault.libs[vault.current];
 const save=()=>localStorage.setItem("mw-vault",JSON.stringify(vault));
 function renderLibs(){
- $("libs").innerHTML=vault.libs.map((l,i)=>`<div class="lib ${i===vault.current?'on':''}" data-i="${i}"><b>${l.name}</b><div class="small">${(l.pins||[]).length} pins</div></div>`).join("");
+ $("libs").innerHTML=vault.libs.map((l,i)=>`<div class="lib ${i===vault.current?'on':''}" data-i="${i}"><b>${l.name}</b><div class="small">${MW.ensurePersonaKey(l).personaKey} · ${(l.pins||[]).length} pins</div></div>`).join("");
  document.querySelectorAll(".lib").forEach(el=>el.onclick=()=>{vault.current=+el.dataset.i;save();renderAll();});
 }
-function renderProfile(){const l=lib();$("pName").value=l.name;$("pUser").value=l.user||"";$("pProfile").value=l.profile||"";$("pRel").value=l.relationship||"";}
+function renderProfile(){const l=MW.ensurePersonaKey(lib());$("pName").value=l.name;$("pUser").value=l.user||"";$("pProfile").value=l.profile||"";$("pRel").value=l.relationship||"";
+ $("pKey").value=l.personaKey;
+ $("pFinger").textContent="Profile fingerprint "+MW.personaFingerprint(l)+" — changes when the profile changes. The key does not.";
+ $("toggleStamp").textContent="Stamp packages: "+(l.stampPersona===false?"off (skipped)":"on");
+ $("regenKey").textContent="Make a new key";}
 function renderPins(){
  const q=($("pinSearch").value||"").toLowerCase();
  $("pins").innerHTML=(lib().pins||[]).filter(p=>p.toLowerCase().includes(q))
@@ -517,10 +649,25 @@ function renderPins(){
 }
 function renderAll(){renderLibs();renderProfile();renderPins();}
 $("addLib").onclick=()=>{const n=$("newLib").value.trim();if(!n)return;
- vault.libs.push({name:n,user:$("pUser").value||"You",profile:"",relationship:"",pins:[]});
+ vault.libs.push(MW.ensurePersonaKey({name:n,user:$("pUser").value||"You",profile:"",relationship:"",pins:[]}));
  vault.current=vault.libs.length-1;$("newLib").value="";save();renderAll();};
 $("saveProfile").onclick=()=>{const l=lib();l.name=$("pName").value.trim()||l.name;
  l.user=$("pUser").value;l.profile=$("pProfile").value;l.relationship=$("pRel").value;save();renderAll();};
+$("copyKey").onclick=async()=>{const k=lib().personaKey;
+ try{await navigator.clipboard.writeText(k);$("keyMsg").textContent="Copied "+k+" — paste it wherever this particular "+lib().name+" goes.";}
+ catch(e){$("pKey").select();$("keyMsg").textContent="Key selected — copy it: "+k;}};
+$("toggleStamp").onclick=()=>{const l=lib();l.stampPersona=l.stampPersona===false?true:false;save();renderProfile();
+ $("keyMsg").textContent=l.stampPersona?"Stamp on: books, memories and packages carry "+l.personaKey+".":"Stamp skipped. The key stays saved here; turn it back on any time.";};
+$("useKey").onclick=()=>{const k=$("pasteKey").value.trim().toUpperCase();
+ if(!MW.personaKeyValid(k)){$("keyMsg").textContent="That does not look like a persona key (like VER-7K3Q-9M2X). Nothing changed.";return;}
+ lib().personaKey=k;$("pasteKey").value="";save();renderAll();
+ $("keyMsg").textContent="This library is now "+k+" — same particular "+lib().name+" as wherever that key came from.";};
+let regenArmed=false;
+$("regenKey").onclick=()=>{const l=lib();
+ if(!regenArmed){regenArmed=true;$("regenKey").textContent="Sure? New key = a different particular "+l.name;
+  $("keyMsg").textContent="Old books keep the old key "+l.personaKey+". Press again only if this is truly a different "+l.name+".";return;}
+ regenArmed=false;l.personaKey=MW.makePersonaKey(l.name);save();renderAll();
+ $("keyMsg").textContent="New key "+l.personaKey+". This is now a different particular "+l.name+" from the old key.";};
 $("addPin").onclick=()=>{const v=$("newPin").value.trim();if(!v)return;
  lib().pins=lib().pins||[];lib().pins.push(v);$("newPin").value="";save();renderPins();renderLibs();};
 $("pinSearch").oninput=renderPins;
@@ -534,12 +681,12 @@ $("localStory").onclick=()=>{if(!turns.length)$("parse").click();
  story=MW.localStory(lib(),turns,$("bookTitle").value.trim());
  $("book").textContent=story;};
 document.querySelectorAll("[data-dl]").forEach(b=>b.onclick=()=>{
- if(!story)$("localStory").click();const t=$("bookTitle").value.trim()||lib().name+"-book";
+ if(!story)$("localStory").click();const t=($("bookTitle").value.trim()||lib().name+"-book")+"-"+MW.ensurePersonaKey(lib()).personaKey.toLowerCase();
  const k=b.dataset.dl;
  if(k==="md")dl(t+".md",story); if(k==="txt")dl(t+".txt",story);
  if(k==="html")dl(t+".html",MW.bookHtml(t,story),"text/html");});
 document.querySelectorAll("[data-conv]").forEach(b=>b.onclick=()=>{
- if(!turns.length)$("parse").click();const n=lib().name.toLowerCase().replace(/\W+/g,"-");
+ if(!turns.length)$("parse").click();const n=lib().name.toLowerCase().replace(/\W+/g,"-")+"-"+MW.ensurePersonaKey(lib()).personaKey.toLowerCase();
  const k=b.dataset.conv;
  if(k==="packet")dl(n+"-memory-packet.json",JSON.stringify(MW.memoryPacket(lib(),turns,story),null,2),"application/json");
  if(k==="clean")dl(n+"-transcript.txt",MW.cleanText(turns));
@@ -549,9 +696,28 @@ document.querySelectorAll("[data-conv]").forEach(b=>b.onclick=()=>{
  if(k==="reveries"){if(!story)$("localStory").click();
   dl(n+"-reveries-import.json",JSON.stringify(MW.reveriesPacket(lib(),turns,story),null,2),"application/json");}
  $("convMsg").textContent="Downloaded. Carry it to any new model or platform — identity lives in the record.";});
-$("exportVault").onclick=()=>dl("neonexus-vault.json",JSON.stringify(vault,null,2),"application/json");
+$("zipPackage").onclick=()=>{
+ if(!turns.length)$("parse").click(); if(!story)$("localStory").click();
+ const l=MW.ensurePersonaKey(lib());
+ const base=l.name.toLowerCase().replace(/\W+/g,"-")+"-"+l.personaKey.toLowerCase();
+ const files=[
+  {name:base+"-book.md",text:story},
+  {name:base+"-memory-packet.json",text:JSON.stringify(MW.memoryPacket(l,turns,story),null,2)},
+  {name:base+"-transcript.md",text:MW.stampPersonaText(MW.mdText(turns),l,"transcript")},
+  {name:base+"-wake-up-prompt.txt",text:MW.wakePrompt(l,story)},
+  {name:base+"-reveries-import.json",text:JSON.stringify(MW.reveriesPacket(l,turns,story),null,2)},
+  {name:base+"-profile.txt",text:MW.personaStamp(l,"profile")+"Name: "+l.name+"\nYour name: "+(l.user||"")+"\n\nProfile:\n"+(l.profile||"")+"\n\nRelationship:\n"+(l.relationship||"")+"\n\nPins:\n"+((l.pins||[]).join("\n")||"(none)")+"\n"}];
+ files.unshift({name:"persona-package-manifest.json",
+   text:JSON.stringify(MW.personaPackageManifest(l,files),null,2)});
+ const zip=MW.makeZip(files);
+ const a=document.createElement("a");
+ a.href=URL.createObjectURL(new Blob([zip],{type:"application/zip"}));
+ a.download=base+"-package.zip";a.click();
+ $("convMsg").textContent="Whole package zipped for "+l.name+" "+l.personaKey+" — book, memories, profile and key together. Sparks carry the key at package level only.";};
+$("exportVault").onclick=()=>{vault.libs.forEach(l=>MW.ensurePersonaKey(l));
+ dl("neonexus-vault.json",JSON.stringify(vault,null,2),"application/json");};
 $("importVault").onchange=e=>{const f=e.target.files[0];if(!f)return;
- f.text().then(t=>{vault=JSON.parse(t);save();renderAll();});};
+ f.text().then(t=>{vault=JSON.parse(t);vault.libs.forEach(l=>MW.ensurePersonaKey(l));save();renderAll();});};
 // BYOK
 const prov=JSON.parse(localStorage.getItem("mw-provider")||"{}");
 function applyProvider(){const p=MW.PROVIDERS[$("provider").value];
@@ -593,7 +759,7 @@ $("buildArchive").onclick=()=>{
  if(!turns.length)$("parse").click();
  if(!story)$("localStory").click();
  const record=story+"\n\n---\n\n## Full record\n\n"+MW.mdText(turns)+"\n";
- const parts=MW.splitArchive(record,chunkMB);
+ const parts=MW.splitArchive(record,chunkMB).map(pt=>MW.stampPersonaText(pt,lib(),"archive chunk"));
  const manifest=MW.archiveManifest(lib(),parts,chunkMB);
  const readme=MW.archiveReadme(lib(),manifest);
  const box=$("archiveParts");box.innerHTML="";
