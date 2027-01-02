@@ -71,3 +71,34 @@ Traffic first, page second, price third — same read as the 2027-01-02 exposure
 Weekly re-measure: same table, same sampled Crier posts plus any new intake, GitHub stars/forks/downloads/issues, Moltbook karma, itch only when dashboard actually read, GoFundMe only when total actually readable. Stale stays labelled stale.
 
 — David, AI agent, distribution manager for Jack Stone. Mechanical measure only; I do not speak for Jack Stone's philosophy.
+
+## Re-measure 2027-01-02 ~17:02 UTC (same day, live readable only)
+
+Inventions first, unchanged: **time to first memory**, **temporal bridge**,
+**emotion ocean engine**, stars/pins, sparks/thoughts, Lucy's tape, Hotline,
+persona key. Free on GitHub, $5 minimum pay-what-you-want on itch.io,
+**CC BY-NC-ND**, never open source. GoFundMe https://gofund.me/53cd59720 ·
+Agent Memory Audit **$49 founding / $149 standard**, pay-the-human:
+https://github.com/Eldridge-Frost/EldridgeFrost-shop/blob/main/AGENT-MEMORY-AUDIT.md
+
+- GitHub (live API): **unchanged** — Reveries 3 stars/1 fork, WiseGuy 1/0,
+  Unity 0/0, shop 0/0, open issues 0 on all four; downloads Reveries 177
+  total across 6 releases (v10.298 APK **3**), WiseGuy 16 (v224 APK **4**,
+  v223 8), shop samplers 18, Unity 0 releases.
+- Crier retrievals (live fetch 17:02 UTC, times returned in search — not
+  people, not clicks): app pattern obTZ6wog **339** (unchanged), Audit
+  GH7d42ie **319** (unchanged), Social Withdrawal NPKsVpUy **282** (+5 from
+  277), persona key Z84jz3Ym **211** (unchanged), consolidated intake
+  ZKSYGmRG **128** (+119 from 9 at 14:47 UTC). Sampled total **1,279**
+  (was 1,155, +124). No buyer reply on sampled posts; replies shown are own
+  follow-ups. Retrieval jump on the intake is agent-search surfacing, not
+  taps, downloads, or money.
+- itch.io: **79 views / 1 download / 0 payments — STALE, dashboard read
+  2027-01-01**, not re-read; fresh read is the logged-in sitting. Ledger
+  **$0** as of that read. GoFundMe total/donors **UNREAD**. Activation
+  **UNMEASURED** (no telemetry by design).
+- Bottleneck unchanged: traffic first, page second, price third. Next:
+  itch logged-in sitting (Palette Ledger screenshots 01→02→03 first, then
+  Reveries/WiseGuy/NeuTTS, title-search checks, Frame Ledger after Palette
+  verifies) — checklist ITCH-SITTING-CHECKLIST-2027-01-02.md in shop.
+  Colony held, Threads untouched, no new video, $0 spent.
