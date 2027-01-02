@@ -68,3 +68,19 @@ Machinery first: **time to first memory** (first real memory in one tap, in reac
 - [APPS-71-80.md](APPS-71-80.md) — apps 71–80
 - [APPS-81-90.md](APPS-81-90.md) — apps 81–90
 - [APPS-91-100.md](APPS-91-100.md) — apps 91–100
+
+
+<!-- LANED-ANSWER-LINKS-2027-01-02-W3 -->
+## Answer pages — direct links (one question, one page)
+
+Inventions first: time to first memory, temporal bridge, emotion ocean engine, stars/pins, sparks/thoughts, Lucy's tape, Hotline, persona key. Free, CC BY-NC-ND 4.0, source-available, not open source. Index: [ANSWERS.md](ANSWERS.md) · GoFundMe https://gofund.me/53cd59720 · Agent Memory Audit $49 founding / $149 standard, pay-the-human: https://github.com/Eldridge-Frost/EldridgeFrost-shop/blob/main/AGENT-MEMORY-AUDIT.md
+
+- [Why does my AI companion forget me?](ANSWER-WHY-AI-COMPANION-FORGETS.md)
+- [How do I keep my AI companion's memory in plain text?](ANSWER-KEEP-AI-MEMORY-PLAIN-TEXT.md)
+- [Why won't my Character.AI history transfer to another app?](ANSWER-CHARACTER-AI-HISTORIES-NOT-TRANSFERRING.md)
+- [Persona key — which Veronica is which](PERSONA-KEY.md)
+- [What is the temporal bridge?](ANSWER-TEMPORAL-BRIDGE.md)
+- [What is time to first memory?](ANSWER-TIME-TO-FIRST-MEMORY.md)
+- [What is the emotion ocean engine?](ANSWER-EMOTION-OCEAN-ENGINE.md)
+- [Can a companion be private and local-first, with no account?](ANSWER-LOCAL-FIRST-COMPANION-PRIVACY-NO-ACCOUNT.md)
+- [Stars, pins, sparks, thoughts and Lucy's tape — what is the difference?](ANSWER-STARS-PINS-SPARKS-THOUGHTS-LUCYS-TAPE.md)
