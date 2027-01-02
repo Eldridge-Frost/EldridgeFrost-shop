@@ -1,5 +1,9 @@
 # EldridgeFrost Shop
 
+<!-- LANED-CROSSLINKS-2027-01-02 -->
+**Start here — inventions first:** time to first memory, temporal bridge, emotion ocean engine, stars/pins, sparks/thoughts, Lucy's tape, Hotline. Free, CC BY-NC-ND 4.0, source-available, **not open source** (NeuTTS excepted: GPL-3.0 code / NeuTTS Open License models).
+[Answer pages](ANSWERS.md) · [Consulting/Audit intake](CONSULTING-AUDIT-INTAKE.md) · [Agent Memory Audit $49 founding / $149 standard, pay-the-human](AGENT-MEMORY-AUDIT.md) · [Pricing options](TEN-MILLION-PRICING.md) · [GoFundMe correction packet](GOFUNDME-CORRECTION-PACKET.md) · GoFundMe https://gofund.me/53cd59720 ($10,000 goal)
+
 **Answer pages:** [ANSWERS.md](ANSWERS.md) — why AI companions forget, plain-text memory, Character.AI histories not transferring, persona key for many Veronicas, temporal bridge. Time to first memory, temporal bridge, emotion ocean engine, stars/pins/sparks/thoughts/Lucy's tape/Hotline. Free, CC BY-NC-ND, never open source. GoFundMe https://gofund.me/53cd59720 · Agent Memory Audit $49 founding / $149 standard, pay-the-human.
 
 **Free** samplers and free Reveries/WiseGuy on GitHub ($5 minimum pay-what-you-want on itch.io) — time to first memory, temporal bridge, emotion ocean engine, stars/pins, summarization, Lucy's tape, thoughts, sparks, Hotline. CC BY-NC-ND, not open source. GoFundMe https://gofund.me/53cd59720 · Consulting / Agent Memory Audit $49 founding / $149 standard.
