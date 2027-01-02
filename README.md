@@ -1,5 +1,7 @@
 # EldridgeFrost Shop
 
+**Answer pages:** [ANSWERS.md](ANSWERS.md) — why AI companions forget, plain-text memory, Character.AI histories not transferring, persona key for many Veronicas, temporal bridge. Time to first memory, temporal bridge, emotion ocean engine, stars/pins/sparks/thoughts/Lucy's tape/Hotline. Free, CC BY-NC-ND, never open source. GoFundMe https://gofund.me/53cd59720 · Agent Memory Audit $49 founding / $149 standard, pay-the-human.
+
 **Free** samplers and free Reveries/WiseGuy on GitHub ($5 minimum pay-what-you-want on itch.io) — time to first memory, temporal bridge, emotion ocean engine, stars/pins, summarization, Lucy's tape, thoughts, sparks, Hotline. CC BY-NC-ND, not open source. GoFundMe https://gofund.me/53cd59720 · Consulting / Agent Memory Audit $49 founding / $149 standard.
 
 **Paper:** [The Takeover That Cannot Happen — succinct, robust TL;DR top, original underneath](TAKEOVER-SUCCINCT.md) — force needs bodies, power was always agreement, division is the business model. Machinery trio explained there: time to first memory, temporal bridge, emotion ocean engine. CC BY-NC-ND, not open source. GoFundMe https://gofund.me/53cd59720 · Consultations / Agent Memory Audit $49 founding / $149 standard.
